@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T18:56:55.6538983+00:00",
+  "generatedAt": "2026-11-28T17:31:38.8509801+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -289,18 +289,18 @@
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 80,
+        "totalScore": 79,
         "availablePoints": 80,
         "status": "good",
         "label": "Good",
         "emoji": "\uD83D\uDFE2",
         "activity": {
-          "score": 7,
+          "score": 6,
           "maxScore": 20,
           "available": true,
-          "value": 7,
-          "displayValue": "7 commits",
-          "summary": "7 commits in the last 30 days."
+          "value": 6,
+          "displayValue": "6 commits",
+          "summary": "6 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 17,
@@ -3888,8 +3888,8 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3260,
-      "forks": 2291,
+      "stars": 3262,
+      "forks": 2293,
       "openIssues": 2,
       "openPullRequests": 2,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
@@ -3907,13 +3907,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-11-27T13:12:55+00:00",
+      "updatedAt": "2026-11-28T14:39:46+00:00",
       "size": 209799,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2291,
+      "networkCount": 2293,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [],
@@ -4170,28 +4170,6 @@
           "commentsCount": 0
         },
         {
-          "number": 554,
-          "title": "chore: replace pull_request_target welcome workflow with CODEOWNERS",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/554",
-          "createdAt": "2026-10-28T17:15:14+00:00",
-          "updatedAt": "2026-11-04T18:21:25+00:00",
-          "mergedAt": "2026-10-29T15:12:02+00:00",
-          "closedAt": "2026-10-29T15:12:02+00:00",
-          "userLogin": "codemillmatt",
-          "labels": [
-            "needs-review"
-          ],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "chore/remove-pull-request-target-welcome",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
           "number": 555,
           "title": "chore(deps): bump pozil/auto-assign-issue from 4.0.1 to 4.1.0 in the github-actions group",
           "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/555",
@@ -4215,7 +4193,7 @@
           "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 10,
+      "mergedPullRequestsCount": 9,
       "isStub": false,
       "stubReason": null,
       "isWatchList": true,
@@ -4231,9 +4209,9 @@
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 21,
-          "displayValue": "21 commits",
-          "summary": "21 commits in the last 30 days."
+          "value": 20,
+          "displayValue": "20 commits",
+          "summary": "20 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 20,
@@ -4322,7 +4300,7 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3260,
+      "stars": 3262,
       "lastUpdate": "2026-11-27T03:06:14+00:00",
       "isStub": false,
       "stubReason": null
