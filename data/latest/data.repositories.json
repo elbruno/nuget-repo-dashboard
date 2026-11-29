@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:31:38.8509801+00:00",
+  "generatedAt": "2026-11-29T17:47:33.482608+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -517,7 +517,7 @@
       "owner": "elbruno",
       "name": "ElBruno.QwenTTS",
       "fullName": "elbruno/ElBruno.QwenTTS",
-      "stars": 43,
+      "stars": 44,
       "forks": 11,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -544,7 +544,7 @@
         "voice-cloning"
       ],
       "createdAt": "2026-02-21T16:27:42+00:00",
-      "updatedAt": "2026-09-29T18:10:34+00:00",
+      "updatedAt": "2026-11-28T21:43:30+00:00",
       "size": 3075,
       "defaultBranch": "main",
       "homepage": null,
@@ -3081,7 +3081,7 @@
       "owner": "elbruno",
       "name": "ElBruno.ClockTray",
       "fullName": "elbruno/ElBruno.ClockTray",
-      "stars": 8,
+      "stars": 7,
       "forks": 1,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -3105,7 +3105,7 @@
         "winforms"
       ],
       "createdAt": "2026-03-03T16:01:51+00:00",
-      "updatedAt": "2026-08-18T18:48:39+00:00",
+      "updatedAt": "2026-11-29T06:10:39+00:00",
       "size": 2688,
       "defaultBranch": "main",
       "homepage": null,
@@ -3888,8 +3888,8 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3262,
-      "forks": 2293,
+      "stars": 3268,
+      "forks": 2292,
       "openIssues": 2,
       "openPullRequests": 2,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
@@ -3907,13 +3907,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-11-28T14:39:46+00:00",
+      "updatedAt": "2026-11-29T16:32:11+00:00",
       "size": 209799,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2293,
+      "networkCount": 2292,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [],
@@ -4300,7 +4300,7 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3262,
+      "stars": 3268,
       "lastUpdate": "2026-11-27T03:06:14+00:00",
       "isStub": false,
       "stubReason": null
