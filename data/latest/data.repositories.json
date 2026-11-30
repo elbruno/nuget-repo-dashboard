@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:47:33.482608+00:00",
+  "generatedAt": "2026-11-30T22:31:01.5815818+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -970,7 +970,7 @@
       "description": "Reusable local-first speech runtime for .NET \u2014 VAD, STT, LLM, TTS pipeline with Microsoft.Extensions.AI",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-11-23T13:55:14+00:00",
+      "lastPush": "2026-11-30T13:55:17+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 0,
@@ -1019,11 +1019,11 @@
       "closedIssuesCount": 0,
       "recentPullRequests": [
         {
-          "number": 126,
-          "title": "chore(deps): bump github/codeql-action from 4.39.3 to 4.39.4",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.Speech/pull/126",
-          "createdAt": "2026-11-23T13:55:16+00:00",
-          "updatedAt": "2026-11-23T13:55:20+00:00",
+          "number": 127,
+          "title": "chore(deps): bump github/codeql-action from 4.39.3 to 4.39.5",
+          "htmlUrl": "https://github.com/elbruno/ElBruno.Speech/pull/127",
+          "createdAt": "2026-11-30T13:55:07+00:00",
+          "updatedAt": "2026-11-30T13:55:10+00:00",
           "mergedAt": null,
           "closedAt": null,
           "userLogin": "dependabot[bot]",
@@ -1034,7 +1034,7 @@
           "deletions": 0,
           "changedFiles": 0,
           "reviewDecision": null,
-          "headBranch": "dependabot/github_actions/github/codeql-action-4.39.4",
+          "headBranch": "dependabot/github_actions/github/codeql-action-4.39.5",
           "baseBranch": "main",
           "commentsCount": 0
         }
@@ -1531,7 +1531,7 @@
       "owner": "elbruno",
       "name": "ElBruno.AI.Decisions",
       "fullName": "elbruno/ElBruno.AI.Decisions",
-      "stars": 5,
+      "stars": 6,
       "forks": 1,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -1550,7 +1550,7 @@
         "nuget"
       ],
       "createdAt": "2026-09-22T12:05:46+00:00",
-      "updatedAt": "2026-11-03T15:20:10+00:00",
+      "updatedAt": "2026-11-29T23:12:18+00:00",
       "size": 6569,
       "defaultBranch": "main",
       "homepage": null,
@@ -3542,7 +3542,7 @@
       "owner": "elbruno",
       "name": "ElBruno.AI.Jev",
       "fullName": "elbruno/ElBruno.AI.Jev",
-      "stars": 5,
+      "stars": 6,
       "forks": 1,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -3561,7 +3561,7 @@
         "nuget"
       ],
       "createdAt": "2026-09-22T12:05:46+00:00",
-      "updatedAt": "2026-11-03T15:20:10+00:00",
+      "updatedAt": "2026-11-29T23:12:18+00:00",
       "size": 6569,
       "defaultBranch": "main",
       "homepage": null,
@@ -3888,14 +3888,14 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3268,
-      "forks": 2292,
-      "openIssues": 2,
-      "openPullRequests": 2,
+      "stars": 3275,
+      "forks": 2298,
+      "openIssues": 3,
+      "openPullRequests": 3,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-11-27T03:06:14+00:00",
+      "lastPush": "2026-11-30T03:29:47+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 47,
@@ -3907,13 +3907,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-11-29T16:32:11+00:00",
-      "size": 209799,
+      "updatedAt": "2026-11-30T18:53:18+00:00",
+      "size": 209829,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2292,
+      "networkCount": 2298,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [],
@@ -3950,6 +3950,52 @@
       "closedIssuesCount": 2,
       "recentPullRequests": [
         {
+          "number": 572,
+          "title": "Bump Aspire.Dashboard.Sdk.linux-x64 and 14 others",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/572",
+          "createdAt": "2026-11-30T03:29:49+00:00",
+          "updatedAt": "2026-11-30T03:29:53+00:00",
+          "mergedAt": null,
+          "closedAt": null,
+          "userLogin": "dependabot[bot]",
+          "labels": [
+            "dependencies",
+            ".NET"
+          ],
+          "isDraft": false,
+          "state": "open",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "dependabot/nuget/samples/CoreSamples/07-foundrylocal-agent-tools/main/nuget-d405c5c792",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
+        {
+          "number": 571,
+          "title": "Bump the nuget group with 24 updates",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/571",
+          "createdAt": "2026-11-30T03:28:59+00:00",
+          "updatedAt": "2026-11-30T03:29:03+00:00",
+          "mergedAt": null,
+          "closedAt": null,
+          "userLogin": "dependabot[bot]",
+          "labels": [
+            "dependencies",
+            ".NET"
+          ],
+          "isDraft": false,
+          "state": "open",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "dependabot/nuget/samples/CoreSamples/07-foundrylocal-agent-tools/main/nuget-622a8a1ddb",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
+        {
           "number": 570,
           "title": "chore(deps): bump actions/setup-dotnet from 6.0.0 to 6.1.0 in the github-actions group",
           "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/570",
@@ -3969,29 +4015,6 @@
           "changedFiles": 0,
           "reviewDecision": null,
           "headBranch": "dependabot/github_actions/github-actions-39799580c0",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
-          "number": 569,
-          "title": "Bump the nuget group with 14 updates",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/569",
-          "createdAt": "2026-11-23T03:23:51+00:00",
-          "updatedAt": "2026-11-23T03:23:55+00:00",
-          "mergedAt": null,
-          "closedAt": null,
-          "userLogin": "dependabot[bot]",
-          "labels": [
-            "dependencies",
-            ".NET"
-          ],
-          "isDraft": false,
-          "state": "open",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "dependabot/nuget/samples/CoreSamples/07-foundrylocal-agent-tools/main/nuget-5311e2ffa5",
           "baseBranch": "main",
           "commentsCount": 0
         }
@@ -4273,7 +4296,7 @@
       "purpose": "Core speech pipeline that depends on ElBruno.Whisper, ElBruno.VibeVoiceTTS, ElBruno.QwenTTS, and ElBruno.LocalLLMs. Monitor for integration requirements and API contracts.",
       "dateAdded": "2026-07-03",
       "stars": 5,
-      "lastUpdate": "2026-11-23T13:55:14+00:00",
+      "lastUpdate": "2026-11-30T13:55:17+00:00",
       "isStub": false,
       "stubReason": null
     },
@@ -4300,8 +4323,8 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3268,
-      "lastUpdate": "2026-11-27T03:06:14+00:00",
+      "stars": 3275,
+      "lastUpdate": "2026-11-30T03:29:47+00:00",
       "isStub": false,
       "stubReason": null
     }
