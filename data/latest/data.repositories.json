@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:31:01.5815818+00:00",
+  "generatedAt": "2026-12-02T06:53:09.7665978+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -3888,17 +3888,17 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3275,
-      "forks": 2298,
+      "stars": 3277,
+      "forks": 2300,
       "openIssues": 3,
       "openPullRequests": 3,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-11-30T03:29:47+00:00",
+      "lastPush": "2026-12-01T17:26:51+00:00",
       "archived": false,
       "retired": false,
-      "watchersCount": 47,
+      "watchersCount": 48,
       "topics": [
         "ai",
         "azure-ai",
@@ -3907,17 +3907,31 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-11-30T18:53:18+00:00",
-      "size": 209829,
+      "updatedAt": "2026-12-02T03:27:48+00:00",
+      "size": 209831,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2298,
+      "networkCount": 2300,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [],
       "recentClosedIssues": [
+        {
+          "number": 573,
+          "title": "Fix hosted decision agent packaging and project context",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/issues/573",
+          "createdAt": "2026-12-01T16:51:37+00:00",
+          "updatedAt": "2026-12-01T17:26:54+00:00",
+          "userLogin": "elbruno",
+          "labels": [
+            "needs-review"
+          ],
+          "commentsCount": 1,
+          "state": "closed",
+          "closedAt": "2026-12-01T17:26:53+00:00"
+        },
         {
           "number": 567,
           "title": "Add a RAG sample with Milvus through Microsoft.Extensions.VectorData",
@@ -3947,7 +3961,7 @@
           "closedAt": "2026-11-02T16:36:35+00:00"
         }
       ],
-      "closedIssuesCount": 2,
+      "closedIssuesCount": 3,
       "recentPullRequests": [
         {
           "number": 572,
@@ -4020,6 +4034,26 @@
         }
       ],
       "recentMergedPullRequests": [
+        {
+          "number": 574,
+          "title": "fix: bundle hosted decision agent dependencies",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/574",
+          "createdAt": "2026-12-01T17:23:47+00:00",
+          "updatedAt": "2026-12-01T17:26:52+00:00",
+          "mergedAt": "2026-12-01T17:26:52+00:00",
+          "closedAt": "2026-12-01T17:26:52+00:00",
+          "userLogin": "elbruno",
+          "labels": [],
+          "isDraft": false,
+          "state": "closed",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "fix-hosted-decision-agent-packaging",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
         {
           "number": 565,
           "title": "chore(deps): bump actions/setup-dotnet from 6.0.0 to 6.1.0 in the github-actions group",
@@ -4191,29 +4225,6 @@
           "headBranch": "elbruno-decision-powered-agent-sample",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 555,
-          "title": "chore(deps): bump pozil/auto-assign-issue from 4.0.1 to 4.1.0 in the github-actions group",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/555",
-          "createdAt": "2026-10-30T03:07:04+00:00",
-          "updatedAt": "2026-11-01T19:42:18+00:00",
-          "mergedAt": "2026-11-01T19:41:54+00:00",
-          "closedAt": "2026-11-01T19:41:54+00:00",
-          "userLogin": "dependabot[bot]",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "dependabot/github_actions/github-actions-b050591099",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
       "mergedPullRequestsCount": 9,
@@ -4240,9 +4251,9 @@
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 0.5,
-          "displayValue": "0.5 days",
-          "summary": "0.5 average days to close recent issues."
+          "value": 0.3,
+          "displayValue": "0.3 days",
+          "summary": "0.3 average days to close recent issues."
         },
         "releaseFrequency": {
           "score": 0,
@@ -4323,8 +4334,8 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3275,
-      "lastUpdate": "2026-11-30T03:29:47+00:00",
+      "stars": 3277,
+      "lastUpdate": "2026-12-01T17:26:51+00:00",
       "isStub": false,
       "stubReason": null
     }
