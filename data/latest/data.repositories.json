@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:53:09.7665978+00:00",
+  "generatedAt": "2026-12-03T11:32:50.715219+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -184,21 +184,8 @@
       "visibility": "public",
       "htmlUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader",
       "recentIssues": [],
-      "recentClosedIssues": [
-        {
-          "number": 25,
-          "title": "Support .NET Framework (netstandard2.0 target)",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader/issues/25",
-          "createdAt": "2026-10-28T22:16:39+00:00",
-          "updatedAt": "2026-11-02T15:17:54+00:00",
-          "userLogin": "Laurianti",
-          "labels": [],
-          "commentsCount": 0,
-          "state": "closed",
-          "closedAt": "2026-11-02T15:17:54+00:00"
-        }
-      ],
-      "closedIssuesCount": 1,
+      "recentClosedIssues": [],
+      "closedIssuesCount": 0,
       "recentPullRequests": [],
       "recentMergedPullRequests": [
         {
@@ -260,63 +247,43 @@
           "headBranch": "elbruno-downloader-net-11-upgrade",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 26,
-          "title": "Add netstandard2.0 target for .NET Framework",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader/pull/26",
-          "createdAt": "2026-10-28T22:16:49+00:00",
-          "updatedAt": "2026-11-07T10:20:35+00:00",
-          "mergedAt": "2026-11-02T15:17:52+00:00",
-          "closedAt": "2026-11-02T15:17:52+00:00",
-          "userLogin": "Laurianti",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "netstandard2.0-support",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 4,
+      "mergedPullRequestsCount": 3,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 79,
-        "availablePoints": 80,
-        "status": "good",
-        "label": "Good",
-        "emoji": "\uD83D\uDFE2",
+        "totalScore": 72,
+        "availablePoints": 60,
+        "status": "fair",
+        "label": "Fair",
+        "emoji": "\uD83D\uDFE1",
         "activity": {
-          "score": 6,
+          "score": 3,
           "maxScore": 20,
           "available": true,
-          "value": 6,
-          "displayValue": "6 commits",
-          "summary": "6 commits in the last 30 days."
+          "value": 3,
+          "displayValue": "3 commits",
+          "summary": "3 commits in the last 30 days."
         },
         "issueResolution": {
-          "score": 17,
-          "maxScore": 20,
-          "available": true,
-          "value": 4.7,
-          "displayValue": "4.7 days",
-          "summary": "4.7 average days to close recent issues."
+          "score": 0,
+          "maxScore": 0,
+          "available": false,
+          "value": null,
+          "displayValue": null,
+          "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 6,
-          "displayValue": "6 releases",
-          "summary": "6 package releases in the last 30 days across 2 packages."
+          "value": 4,
+          "displayValue": "4 releases",
+          "summary": "4 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -2520,6 +2487,101 @@
     },
     {
       "owner": "elbruno",
+      "name": "ElBruno.Reranking",
+      "fullName": "elbruno/ElBruno.Reranking",
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "description": "A semantic reranking library for .NET with ONNX and Claude backends. Rerank search results with precision using local-first or cloud-based models.",
+      "language": "C#",
+      "license": "MIT",
+      "lastPush": "2026-08-04T21:08:11+00:00",
+      "archived": false,
+      "retired": false,
+      "watchersCount": 0,
+      "topics": [
+        "ai",
+        "bge",
+        "claude-api",
+        "csharp",
+        "dotnet",
+        "nlp",
+        "onnx",
+        "reranking",
+        "semantic-search"
+      ],
+      "createdAt": "2026-04-28T16:38:23+00:00",
+      "updatedAt": "2026-08-04T21:08:23+00:00",
+      "size": 23957,
+      "defaultBranch": "main",
+      "homepage": "https://github.com/elbruno/ElBruno.Reranking",
+      "hasWiki": true,
+      "hasPages": false,
+      "networkCount": 0,
+      "visibility": "public",
+      "htmlUrl": "https://github.com/elbruno/ElBruno.Reranking",
+      "recentIssues": [],
+      "recentClosedIssues": [],
+      "closedIssuesCount": 0,
+      "recentPullRequests": [],
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
+      "isStub": false,
+      "stubReason": null,
+      "isWatchList": false,
+      "watchPurpose": null,
+      "watchDateAdded": null,
+      "maintainability": {
+        "totalScore": 33,
+        "availablePoints": 60,
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
+        "activity": {
+          "score": 0,
+          "maxScore": 20,
+          "available": true,
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
+        },
+        "issueResolution": {
+          "score": 0,
+          "maxScore": 0,
+          "available": false,
+          "value": null,
+          "displayValue": null,
+          "summary": "No recent closed issues with close-time data."
+        },
+        "releaseFrequency": {
+          "score": 0,
+          "maxScore": 20,
+          "available": true,
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 2 packages."
+        },
+        "testCoverage": {
+          "score": 0,
+          "maxScore": 0,
+          "available": false,
+          "value": null,
+          "displayValue": null,
+          "summary": "Coverage percentage not found in README."
+        },
+        "documentation": {
+          "score": 20,
+          "maxScore": 20,
+          "available": true,
+          "value": 20,
+          "displayValue": "Complete",
+          "summary": "README present, docs/ present."
+        }
+      }
+    },
+    {
+      "owner": "elbruno",
       "name": "ElBruno.PersonaPlex",
       "fullName": "elbruno/ElBruno.PersonaPlex",
       "stars": 6,
@@ -2625,101 +2687,6 @@
           "value": 4,
           "displayValue": "4 releases",
           "summary": "4 package releases in the last 30 days across 2 packages."
-        },
-        "testCoverage": {
-          "score": 0,
-          "maxScore": 0,
-          "available": false,
-          "value": null,
-          "displayValue": null,
-          "summary": "Coverage percentage not found in README."
-        },
-        "documentation": {
-          "score": 20,
-          "maxScore": 20,
-          "available": true,
-          "value": 20,
-          "displayValue": "Complete",
-          "summary": "README present, docs/ present."
-        }
-      }
-    },
-    {
-      "owner": "elbruno",
-      "name": "ElBruno.Reranking",
-      "fullName": "elbruno/ElBruno.Reranking",
-      "stars": 4,
-      "forks": 0,
-      "openIssues": 0,
-      "openPullRequests": 0,
-      "description": "A semantic reranking library for .NET with ONNX and Claude backends. Rerank search results with precision using local-first or cloud-based models.",
-      "language": "C#",
-      "license": "MIT",
-      "lastPush": "2026-08-04T21:08:11+00:00",
-      "archived": false,
-      "retired": false,
-      "watchersCount": 0,
-      "topics": [
-        "ai",
-        "bge",
-        "claude-api",
-        "csharp",
-        "dotnet",
-        "nlp",
-        "onnx",
-        "reranking",
-        "semantic-search"
-      ],
-      "createdAt": "2026-04-28T16:38:23+00:00",
-      "updatedAt": "2026-08-04T21:08:23+00:00",
-      "size": 23957,
-      "defaultBranch": "main",
-      "homepage": "https://github.com/elbruno/ElBruno.Reranking",
-      "hasWiki": true,
-      "hasPages": false,
-      "networkCount": 0,
-      "visibility": "public",
-      "htmlUrl": "https://github.com/elbruno/ElBruno.Reranking",
-      "recentIssues": [],
-      "recentClosedIssues": [],
-      "closedIssuesCount": 0,
-      "recentPullRequests": [],
-      "recentMergedPullRequests": [],
-      "mergedPullRequestsCount": 0,
-      "isStub": false,
-      "stubReason": null,
-      "isWatchList": false,
-      "watchPurpose": null,
-      "watchDateAdded": null,
-      "maintainability": {
-        "totalScore": 33,
-        "availablePoints": 60,
-        "status": "needs-attention",
-        "label": "Needs attention",
-        "emoji": "\uD83D\uDD34",
-        "activity": {
-          "score": 0,
-          "maxScore": 20,
-          "available": true,
-          "value": 0,
-          "displayValue": "0 commits",
-          "summary": "0 commits in the last 30 days."
-        },
-        "issueResolution": {
-          "score": 0,
-          "maxScore": 0,
-          "available": false,
-          "value": null,
-          "displayValue": null,
-          "summary": "No recent closed issues with close-time data."
-        },
-        "releaseFrequency": {
-          "score": 0,
-          "maxScore": 20,
-          "available": true,
-          "value": 0,
-          "displayValue": "0 releases",
-          "summary": "0 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -3888,8 +3855,8 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3277,
-      "forks": 2300,
+      "stars": 3279,
+      "forks": 2305,
       "openIssues": 3,
       "openPullRequests": 3,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
@@ -3907,13 +3874,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-02T03:27:48+00:00",
+      "updatedAt": "2026-12-03T09:40:25+00:00",
       "size": 209831,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2300,
+      "networkCount": 2305,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [],
@@ -3945,23 +3912,9 @@
           "commentsCount": 1,
           "state": "closed",
           "closedAt": "2026-11-17T14:50:04+00:00"
-        },
-        {
-          "number": 556,
-          "title": "Add a decision-powered .NET agent sample with Microsoft Agent Framework and Foundry Hosted Agents",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/issues/556",
-          "createdAt": "2026-11-02T15:43:28+00:00",
-          "updatedAt": "2026-11-02T16:36:35+00:00",
-          "userLogin": "elbruno",
-          "labels": [
-            "needs-review"
-          ],
-          "commentsCount": 1,
-          "state": "closed",
-          "closedAt": "2026-11-02T16:36:35+00:00"
         }
       ],
-      "closedIssuesCount": 3,
+      "closedIssuesCount": 2,
       "recentPullRequests": [
         {
           "number": 572,
@@ -4185,75 +4138,35 @@
           "headBranch": "dependabot/nuget/samples/CoreSamples/DecisionAgent-01-FoundryHosted/src/SupportRoutingAgent/main/nuget-87a5670fd7",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 558,
-          "title": "chore: Remove Squad tooling and dedicated automation",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/558",
-          "createdAt": "2026-11-02T16:25:41+00:00",
-          "updatedAt": "2026-11-04T18:21:33+00:00",
-          "mergedAt": "2026-11-02T16:35:03+00:00",
-          "closedAt": "2026-11-02T16:35:03+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-remove-squad-tooling",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
-          "number": 557,
-          "title": "feat: add decision-powered Foundry hosted agent sample",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/557",
-          "createdAt": "2026-11-02T16:06:29+00:00",
-          "updatedAt": "2026-11-04T18:21:27+00:00",
-          "mergedAt": "2026-11-02T16:36:33+00:00",
-          "closedAt": "2026-11-02T16:36:33+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-decision-powered-agent-sample",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 9,
+      "mergedPullRequestsCount": 7,
       "isStub": false,
       "stubReason": null,
       "isWatchList": true,
       "watchPurpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "watchDateAdded": "2026-08-19",
       "maintainability": {
-        "totalScore": 100,
+        "totalScore": 97,
         "availablePoints": 60,
         "status": "good",
         "label": "Good",
         "emoji": "\uD83D\uDFE2",
         "activity": {
-          "score": 20,
+          "score": 18,
           "maxScore": 20,
           "available": true,
-          "value": 20,
-          "displayValue": "20 commits",
-          "summary": "20 commits in the last 30 days."
+          "value": 18,
+          "displayValue": "18 commits",
+          "summary": "18 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 0.3,
-          "displayValue": "0.3 days",
-          "summary": "0.3 average days to close recent issues."
+          "value": 0.4,
+          "displayValue": "0.4 days",
+          "summary": "0.4 average days to close recent issues."
         },
         "releaseFrequency": {
           "score": 0,
@@ -4334,7 +4247,7 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3277,
+      "stars": 3279,
       "lastUpdate": "2026-12-01T17:26:51+00:00",
       "isStub": false,
       "stubReason": null
