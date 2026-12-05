@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T17:57:19.0240582+00:00",
-  "totalRepos": 28,
+  "generatedAt": "2026-12-05T17:57:59.7354377+00:00",
+  "totalRepos": 29,
   "profiles": [
     {
       "repo": "elbruno/ElBruno.MarkItDotNet",
@@ -151,6 +151,12 @@
       "configFile": "elbruno-ElBruno.QRCodeGenerator.json",
       "accentColor": "#B85C5B",
       "icon": "\uD83D\uDCF7"
+    },
+    {
+      "repo": "elbruno/ElBruno.AI.Jev",
+      "configFile": "elbruno-ElBruno.AI.Jev.json",
+      "accentColor": "#8E54D1",
+      "icon": "\uD83D\uDD37"
     },
     {
       "repo": "elbruno/openclawnet",
