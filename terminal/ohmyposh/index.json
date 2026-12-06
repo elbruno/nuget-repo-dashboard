@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:57:59.7354377+00:00",
+  "generatedAt": "2026-12-06T17:52:13.8842831+00:00",
   "totalRepos": 29,
   "profiles": [
     {
@@ -99,12 +99,6 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "elbruno/ElBruno.Reranking",
-      "configFile": "elbruno-ElBruno.Reranking.json",
-      "accentColor": "#A97061",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "elbruno/ElBruno.PersonaPlex",
       "configFile": "elbruno-ElBruno.PersonaPlex.json",
       "accentColor": "#7DBBB3",
@@ -115,6 +109,12 @@
       "configFile": "elbruno-ElBruno.ModelContextProtocol.json",
       "accentColor": "#C3627F",
       "icon": "\uD83D\uDD0C"
+    },
+    {
+      "repo": "elbruno/ElBruno.Reranking",
+      "configFile": "elbruno-ElBruno.Reranking.json",
+      "accentColor": "#A97061",
+      "icon": "\uD83D\uDD37"
     },
     {
       "repo": "ElBruno/ElBruno.BM25",
