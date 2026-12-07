@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T17:52:10.1285506+00:00",
+  "generatedAt": "2026-12-07T22:50:55.7888641+00:00",
   "packages": [
     {
       "packageId": "ElBruno.MarkItDotNet",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 66697,
+      "totalDownloads": 66719,
       "description": ".NET library that converts file formats to Markdown for AI pipelines, documentation workflows, and developer tools. Inspired by Python markitdown.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -148,7 +148,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 65727,
+      "totalDownloads": 65757,
       "description": "Structured document model for ElBruno.MarkItDotNet ingestion pipelines. Defines Document, Section, Block hierarchy for layout-aware processing.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -170,7 +170,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 49815,
+      "totalDownloads": 49841,
       "description": "Excel (.xlsx) to Markdown converter for ElBruno.MarkItDotNet. Converts spreadsheet sheets to Markdown tables.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -228,7 +228,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 41865,
+      "totalDownloads": 41885,
       "description": "PowerPoint (.pptx) to Markdown converter for ElBruno.MarkItDotNet. Converts slides and speaker notes to Markdown.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -286,7 +286,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 35864,
+      "totalDownloads": 35875,
       "description": "AI-powered converters for ElBruno.MarkItDotNet using IChatClient. Provides OCR, image captioning, and audio transcription.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -360,7 +360,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.3",
-      "totalDownloads": 37598,
+      "totalDownloads": 37730,
       "description": "A .NET library to download files (ONNX models, tokenizers, voice presets, etc.) from Hugging Face Hub repositories with progress reporting, caching, and authentication support.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader",
@@ -424,7 +424,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 28251,
+      "totalDownloads": 28363,
       "description": "Local embedding generation using Microsoft.Extensions.AI and ONNX Runtime",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -649,7 +649,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.11.0",
-      "totalDownloads": 8291,
+      "totalDownloads": 8311,
       "description": "Run Qwen3-TTS text-to-speech locally from C# using ONNX Runtime. Models download automatically from HuggingFace on first run.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
@@ -766,7 +766,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 8158,
+      "totalDownloads": 8173,
       "description": "A .NET library for local text-to-image generation using Stable Diffusion and ONNX Runtime. Supports multiple models (SD 1.5, LCM Dreamshaper) with automatic model download from HuggingFace and native C# inference \u2014 no Python dependency.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -882,7 +882,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.24.3",
-      "totalDownloads": 7438,
+      "totalDownloads": 7453,
       "description": "Local LLM chat completions using Microsoft.Extensions.AI and ONNX Runtime GenAI. IChatClient implementation for running LLMs locally.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
@@ -969,7 +969,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 5449,
+      "totalDownloads": 5457,
       "description": "Core abstractions for ElBruno.Speech \u2014 audio types, provider contracts, session interfaces, and error types.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -1023,7 +1023,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 5058,
+      "totalDownloads": 5073,
       "description": "Microsoft Foundry cloud image generation for ElBruno.Text2Image. Provides FLUX.2 and MAI image generation via the Microsoft Foundry REST API. No local models needed \u2014 runs in the cloud.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -1097,7 +1097,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 4860,
+      "totalDownloads": 4866,
       "description": "NVIDIA CUDA GPU acceleration for ElBruno.Text2Image. Install this package instead of ElBruno.Text2Image to enable CUDA-based inference for Stable Diffusion image generation on NVIDIA GPUs.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -1158,7 +1158,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 4849,
+      "totalDownloads": 4866,
       "description": "Audio primitives for ElBruno.Speech \u2014 WAV I/O, PCM conversion, resampling, framing, and ring buffers.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -1201,7 +1201,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 4112,
+      "totalDownloads": 4124,
       "description": "SQLite backend for MemPalace.NET with managed BLOB vector storage and cosine similarity search.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -1241,7 +1241,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 4990,
+      "totalDownloads": 4993,
       "description": "CPU runtime for ElBruno.Text2Image. Includes all text-to-image generation functionality with CPU-based inference via ONNX Runtime. Install this for environments without a GPU.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -1300,7 +1300,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 4658,
+      "totalDownloads": 4673,
       "description": "DirectML GPU acceleration for ElBruno.Text2Image. Install this package instead of ElBruno.Text2Image to enable DirectML-based inference for Stable Diffusion image generation on AMD, Intel, and NVIDIA GPUs (Windows only).",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -1360,7 +1360,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.7.0",
-      "totalDownloads": 4931,
+      "totalDownloads": 4938,
       "description": "AI-powered knowledge graph builder for codebases",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/graphify-dotnet",
@@ -1375,7 +1375,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 4591,
+      "totalDownloads": 4603,
       "description": "Core domain types and storage interfaces for MemPalace.NET \u2014 local-first AI memory with wings/rooms/drawers hierarchy.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -1411,11 +1411,122 @@
       }
     },
     {
+      "packageId": "ElBruno.Text2Image.Cli",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.7.3",
+      "totalDownloads": 4569,
+      "description": "Cross-platform CLI for AI text-to-image generation. Supports FLUX.2 and MAI image models (Microsoft Foundry), plus GPT-Image models (Azure OpenAI). Lightweight cloud-first design (~30 MB). For local CPU/GPU inference, see ElBruno.Text2Image.Cli.Full.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
+      "tags": [
+        "text-to-image",
+        "stable-diffusion",
+        "flux",
+        "mai",
+        "gpt-image",
+        "dalle",
+        "ai",
+        "image-generation",
+        "cli",
+        "dotnet-tool",
+        "azure-openai"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T01:01:49.007+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": null
+    },
+    {
+      "packageId": "ElBruno.LocalEmbeddings.VectorData",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.9",
+      "totalDownloads": 4564,
+      "description": "Microsoft.Extensions.VectorData integration for ElBruno.LocalEmbeddings",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
+      "tags": [
+        "embeddings",
+        "onnx",
+        "ai",
+        "local",
+        "microsoft-extensions-ai",
+        "vectordata",
+        "semantic-search"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T00:36:32.077+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 11,
+        "dependencies": [
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.LocalEmbeddings.KernelMemory",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 4268,
+      "totalDownloads": 4275,
       "description": "Kernel Memory integration for ElBruno.LocalEmbeddings \u2014 provides ITextEmbeddingGenerator adapter and KernelMemoryBuilder extensions",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -1501,122 +1612,11 @@
       }
     },
     {
-      "packageId": "ElBruno.Text2Image.Cli",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.7.3",
-      "totalDownloads": 4540,
-      "description": "Cross-platform CLI for AI text-to-image generation. Supports FLUX.2 and MAI image models (Microsoft Foundry), plus GPT-Image models (Azure OpenAI). Lightweight cloud-first design (~30 MB). For local CPU/GPU inference, see ElBruno.Text2Image.Cli.Full.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
-      "tags": [
-        "text-to-image",
-        "stable-diffusion",
-        "flux",
-        "mai",
-        "gpt-image",
-        "dalle",
-        "ai",
-        "image-generation",
-        "cli",
-        "dotnet-tool",
-        "azure-openai"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T01:01:49.007+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": null
-    },
-    {
-      "packageId": "ElBruno.LocalEmbeddings.VectorData",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.6.9",
-      "totalDownloads": 4528,
-      "description": "Microsoft.Extensions.VectorData integration for ElBruno.LocalEmbeddings",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
-      "tags": [
-        "embeddings",
-        "onnx",
-        "ai",
-        "local",
-        "microsoft-extensions-ai",
-        "vectordata",
-        "semantic-search"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T00:36:32.077+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 11,
-        "dependencies": [
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalLLMs.Rag",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.24.3",
-      "totalDownloads": 4100,
+      "totalDownloads": 4111,
       "description": "RAG (Retrieval-Augmented Generation) pipeline for ElBruno.LocalLLMs. Provides document chunking, embedding storage, and semantic search.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
@@ -1685,7 +1685,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 3805,
+      "totalDownloads": 3824,
       "description": "CLIP-based image embedding generation using ONNX Runtime for local multimodal search and RAG scenarios",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -1855,7 +1855,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.30",
-      "totalDownloads": 3950,
+      "totalDownloads": 3952,
       "description": "Windows systray monitor for Foundry Local \u2014 model load/unload notifications, mini status window",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.FoundryLocalMonitor",
@@ -1876,7 +1876,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 3253,
+      "totalDownloads": 3259,
       "description": "Model downloader for ElBruno.LocalEmbeddings.ImageEmbeddings",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -1946,7 +1946,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.24.3",
-      "totalDownloads": 3745,
+      "totalDownloads": 3755,
       "description": "BitNet 1.58-bit LLM inference using bitnet.cpp. IChatClient implementation for Microsoft.Extensions.AI.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
@@ -2008,7 +2008,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 3987,
+      "totalDownloads": 3999,
       "description": "Temporal knowledge graph for MemPalace.NET with entity-relationship triples and validity windows.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -2058,7 +2058,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 3611,
+      "totalDownloads": 3614,
       "description": "Speech pipeline orchestration for ElBruno.Speech \u2014 VAD \u2192 STT \u2192 LLM \u2192 TTS with bounded channels, barge-in, and session management.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -2169,11 +2169,57 @@
       }
     },
     {
+      "packageId": "ElBruno.AI.Decisions.Foundry",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.10.0",
+      "totalDownloads": 3433,
+      "description": "Typed text and image decisions on Microsoft Foundry: Microsoft-Decision-1 through SystemOne and gpt-6-luna through the Azure OpenAI Decisions API.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "foundry",
+        "gpt-6-luna",
+        "microsoft-decision-1",
+        "classification",
+        "routing",
+        "dotnet",
+        "tentative"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-26T02:21:39.49+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 3,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.10.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Azure.Identity",
+            "version": "[1.21.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.QwenTTS.VoiceCloning",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.11.0",
-      "totalDownloads": 3346,
+      "totalDownloads": 3350,
       "description": "Voice cloning extension for ElBruno.QwenTTS. Clone any voice from a 3-second audio sample using the Qwen3-TTS Base model with ECAPA-TDNN speaker encoder.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
@@ -2246,57 +2292,11 @@
       }
     },
     {
-      "packageId": "ElBruno.AI.Decisions.Foundry",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 3412,
-      "description": "Typed text and image decisions on Microsoft Foundry: Microsoft-Decision-1 through SystemOne and gpt-6-luna through the Azure OpenAI Decisions API.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "foundry",
-        "gpt-6-luna",
-        "microsoft-decision-1",
-        "classification",
-        "routing",
-        "dotnet",
-        "tentative"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-26T02:21:39.49+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 3,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.10.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Azure.Identity",
-            "version": "[1.21.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.VibeVoiceTTS",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.8.1",
-      "totalDownloads": 3411,
+      "totalDownloads": 3434,
       "description": "A .NET library for VibeVoice text-to-speech using ONNX Runtime. Supports automatic model download from HuggingFace, voice presets, and native C# inference with no Python dependency.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.VibeVoiceTTS",
@@ -2368,7 +2368,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 3347,
+      "totalDownloads": 3353,
       "description": "Harrier-OSS-v1 embedding model integration for ElBruno.LocalEmbeddings \u2014 decoder-only transformer with last-token pooling and 94\u002B language support",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -2439,99 +2439,11 @@
       }
     },
     {
-      "packageId": "ElBruno.Speech.NAudio",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.6.4",
-      "totalDownloads": 2921,
-      "description": "Windows audio I/O for ElBruno.Speech via NAudio \u2014 microphone input, speaker output, and device enumeration.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
-      "tags": [
-        "speech",
-        "audio",
-        "naudio",
-        "microphone",
-        "windows",
-        "dotnet"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T02:54:17.61+00:00",
-      "releasesLast30Days": 3,
-      "dependencies": {
-        "directCount": 12,
-        "dependencies": [
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Audio",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio.WinMM",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Audio",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio.WinMM",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Audio",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "NAudio.WinMM",
-            "version": "[2.4.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.Whisper",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.1",
-      "totalDownloads": 3378,
+      "totalDownloads": 3400,
       "description": "Local Whisper speech-to-text using ONNX Runtime. Auto-downloads models from HuggingFace and supports WAV plus raw PCM stream, byte, and float inputs.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.Whisper",
@@ -2624,11 +2536,99 @@
       }
     },
     {
+      "packageId": "ElBruno.Speech.NAudio",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.4",
+      "totalDownloads": 2938,
+      "description": "Windows audio I/O for ElBruno.Speech via NAudio \u2014 microphone input, speaker output, and device enumeration.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
+      "tags": [
+        "speech",
+        "audio",
+        "naudio",
+        "microphone",
+        "windows",
+        "dotnet"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T02:54:17.61+00:00",
+      "releasesLast30Days": 3,
+      "dependencies": {
+        "directCount": 12,
+        "dependencies": [
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Audio",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio.WinMM",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Audio",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio.WinMM",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Audio",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "NAudio.WinMM",
+            "version": "[2.4.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.Speech.Cli",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 3073,
+      "totalDownloads": 3089,
       "description": "CLI tool for ElBruno.Speech \u2014 devices, transcribe, vad, talk, serve, and benchmark commands.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -2648,7 +2648,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 2887,
+      "totalDownloads": 2899,
       "description": "Qualcomm Snapdragon X NPU-accelerated local embedding generation using QNN and ONNX Runtime",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -2749,11 +2749,82 @@
       }
     },
     {
+      "packageId": "ElBruno.MarkItDotNet.Whisper",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 2898,
+      "description": "Local audio transcription for ElBruno.MarkItDotNet using OpenAI Whisper via ONNX Runtime. Converts audio files to Markdown transcripts offline.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "converter",
+        "whisper",
+        "audio",
+        "transcription",
+        "speech-to-text",
+        "onnx",
+        "offline",
+        "markitdown"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:34.35+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 8,
+        "dependencies": [
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.LocalEmbeddings.Npu.Intel",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 2958,
+      "totalDownloads": 2964,
       "description": "Intel Core Ultra NPU-accelerated local embedding generation using OpenVINO and ONNX Runtime",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -2909,82 +2980,11 @@
       }
     },
     {
-      "packageId": "ElBruno.MarkItDotNet.Whisper",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 2881,
-      "description": "Local audio transcription for ElBruno.MarkItDotNet using OpenAI Whisper via ONNX Runtime. Converts audio files to Markdown transcripts offline.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
-      "tags": [
-        "markdown",
-        "converter",
-        "whisper",
-        "audio",
-        "transcription",
-        "speech-to-text",
-        "onnx",
-        "offline",
-        "markitdown"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-19T22:47:34.35+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 8,
-        "dependencies": [
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.Npu",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 2927,
+      "totalDownloads": 2938,
       "description": "NPU-accelerated local embedding generation using DirectML and ONNX Runtime",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -3088,7 +3088,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 2752,
+      "totalDownloads": 2757,
       "description": "OpenTelemetry instrumentation for ElBruno.Speech \u2014 activities, metrics, and Aspire-compatible setup.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -3191,7 +3191,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 2942,
+      "totalDownloads": 2946,
       "description": "Silero VAD provider for ElBruno.Speech \u2014 ONNX Runtime inference, stateful streaming voice activity detection.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -3274,7 +3274,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 2746,
+      "totalDownloads": 2761,
       "description": "Layout-aware and token-aware chunking for ElBruno.MarkItDotNet ingestion pipelines. Supports heading-based, paragraph-based, and token-aware strategies.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3327,7 +3327,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 2898,
+      "totalDownloads": 2902,
       "description": "ASP.NET Core integration for ElBruno.Speech \u2014 WebSocket endpoint, session registry, health checks, and protocol handling.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -3414,7 +3414,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 2390,
+      "totalDownloads": 2403,
       "description": "Command-line tool for converting files to Markdown. Powered by ElBruno.MarkItDotNet.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3440,7 +3440,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 2106,
+      "totalDownloads": 2109,
       "description": "Citation tracking and source traceability for ElBruno.MarkItDotNet ingestion pipelines. Provides page, block, and heading-path references for chunks.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3480,11 +3480,35 @@
       }
     },
     {
+      "packageId": "ElBruno.HuggingFace.Downloader.Cli",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.3",
+      "totalDownloads": 1992,
+      "description": "A .NET CLI tool to download, manage, and inspect cached files from Hugging Face Hub repositories.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader",
+      "tags": [
+        "huggingface",
+        "download",
+        "cli",
+        "dotnet-tool",
+        "onnx",
+        "model",
+        "ml",
+        "ai"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T00:04:26.92+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": null
+    },
+    {
       "packageId": "ElBruno.Realtime",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 2193,
+      "totalDownloads": 2196,
       "description": "Core abstractions for real-time audio conversation in .NET. Provides ITextToSpeechClient, IVoiceActivityDetector, and IRealtimeConversationClient interfaces following Microsoft.Extensions.AI patterns. Pluggable providers for STT, TTS, VAD, and LLM.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -3537,27 +3561,23 @@
       }
     },
     {
-      "packageId": "ElBruno.HuggingFace.Downloader.Cli",
+      "packageId": "ElBruno.OllamaMonitor",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "1.6.3",
-      "totalDownloads": 1976,
-      "description": "A .NET CLI tool to download, manage, and inspect cached files from Hugging Face Hub repositories.",
+      "latestVersion": "0.10.0",
+      "totalDownloads": 1984,
+      "description": "Windows-first Ollama monitor global tool launcher and configuration CLI.",
       "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader",
+      "projectUrl": "",
       "tags": [
-        "huggingface",
-        "download",
-        "cli",
+        "ollama",
+        "monitoring",
         "dotnet-tool",
-        "onnx",
-        "model",
-        "ml",
-        "ai"
+        "windows"
       ],
       "listed": true,
-      "publishedDate": "2026-11-18T00:04:26.92+00:00",
-      "releasesLast30Days": 2,
+      "publishedDate": "2026-06-28T13:38:30.157+00:00",
+      "releasesLast30Days": 0,
       "dependencies": null
     },
     {
@@ -3565,7 +3585,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1772,
+      "totalDownloads": 1774,
       "description": "Quality analysis and scoring for ElBruno.MarkItDotNet ingestion pipelines. Detects OCR issues, duplicate content, broken reading order, and guides fallback routing.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3614,31 +3634,11 @@
       }
     },
     {
-      "packageId": "ElBruno.OllamaMonitor",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 1966,
-      "description": "Windows-first Ollama monitor global tool launcher and configuration CLI.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "",
-      "tags": [
-        "ollama",
-        "monitoring",
-        "dotnet-tool",
-        "windows"
-      ],
-      "listed": true,
-      "publishedDate": "2026-06-28T13:38:30.157+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.AspireMonitor",
       "retired": false,
       "deprecated": true,
       "latestVersion": "1.13.0",
-      "totalDownloads": 2292,
+      "totalDownloads": 2296,
       "description": "Windows system tray monitor for Aspire distributed applications. Install as a global tool and launch with \u0060aspiremon\u0060. See your Aspire resources at a glance, pin the ones you care about in a compact mini window with full URLs, and start/stop your AppHost from the tray.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.AspireMonitor",
@@ -3661,7 +3661,7 @@
       "retired": true,
       "deprecated": true,
       "latestVersion": "0.3.2",
-      "totalDownloads": 2036,
+      "totalDownloads": 2051,
       "description": "Windows-first .NET tool that forwards GitHub Copilot CLI events to the ElBruno.CopilotCLIMonitor systray app.",
       "authors": "El Bruno",
       "projectUrl": "https://github.com/elbruno/ElBruno.CopilotCLIMonitor",
@@ -3684,7 +3684,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.0",
-      "totalDownloads": 1645,
+      "totalDownloads": 1658,
       "description": "Windows tray timeline app for presenters to stay on track during talks, demos, and recordings.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.PresenterTimer",
@@ -3701,11 +3701,64 @@
       "dependencies": null
     },
     {
+      "packageId": "ElBruno.LocalLLMs.BlazorComponents",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.24.3",
+      "totalDownloads": 1929,
+      "description": "Blazor UI components for ElBruno.LocalLLMs \u2014 model status cards, chat boxes, download management, environment diagnostics, RAG playground and more.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
+      "tags": [
+        "blazor",
+        "llm",
+        "onnx",
+        "ai",
+        "local",
+        "chat",
+        "components",
+        "phi",
+        "qwen",
+        "llama",
+        "rag"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T04:42:15.4+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "ElBruno.LocalLLMs.Rag",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs.Rag",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.MarkItDotNet.AzureSearch",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1912,
+      "totalDownloads": 1923,
       "description": "Azure AI Search integration for ElBruno.MarkItDotNet ingestion pipelines. Provides index schema, document mapping, and batch upload helpers.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3816,64 +3869,11 @@
       }
     },
     {
-      "packageId": "ElBruno.LocalLLMs.BlazorComponents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.24.3",
-      "totalDownloads": 1911,
-      "description": "Blazor UI components for ElBruno.LocalLLMs \u2014 model status cards, chat boxes, download management, environment diagnostics, RAG playground and more.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
-      "tags": [
-        "blazor",
-        "llm",
-        "onnx",
-        "ai",
-        "local",
-        "chat",
-        "components",
-        "phi",
-        "qwen",
-        "llama",
-        "rag"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T04:42:15.4+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "ElBruno.LocalLLMs.Rag",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs.Rag",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.DocumentIntelligence",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1805,
+      "totalDownloads": 1820,
       "description": "Azure Document Intelligence integration for ElBruno.MarkItDotNet. Provides layout-aware OCR extraction with structured CoreModel output.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -3957,7 +3957,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.0",
-      "totalDownloads": 1768,
+      "totalDownloads": 1795,
       "description": "Provider-neutral .NET 10 abstractions for AI decision models: Choice, Score, and Assess with probabilities and provider confidence. Providers: Microsoft-Decision-1 on Foundry, Ollama, and Jev.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
@@ -3992,7 +3992,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1838,
+      "totalDownloads": 1841,
       "description": "Incremental sync and change detection for ElBruno.MarkItDotNet ingestion pipelines. Supports source hashing, chunk diffing, soft-delete, and sync planning.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -4056,56 +4056,11 @@
       }
     },
     {
-      "packageId": "ElBruno.Speech.BlazorComponents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.6.4",
-      "totalDownloads": 1806,
-      "description": "Blazor Razor Class Library providing ready-to-use speech pipeline UI components for ElBruno.Speech.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
-      "tags": [
-        "speech",
-        "blazor",
-        "components",
-        "rcl",
-        "vad",
-        "stt",
-        "tts",
-        "dotnet"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T02:54:06.457+00:00",
-      "releasesLast30Days": 3,
-      "dependencies": {
-        "directCount": 3,
-        "dependencies": [
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Speech.Abstractions",
-            "version": "[1.6.4, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.VectorData",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1942,
+      "totalDownloads": 1975,
       "description": "Provider-neutral vector record mapping and export for ElBruno.MarkItDotNet ingestion pipelines. Supports Microsoft.Extensions.VectorData abstractions and JSONL export.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -4186,11 +4141,56 @@
       }
     },
     {
+      "packageId": "ElBruno.Speech.BlazorComponents",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.4",
+      "totalDownloads": 1808,
+      "description": "Blazor Razor Class Library providing ready-to-use speech pipeline UI components for ElBruno.Speech.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
+      "tags": [
+        "speech",
+        "blazor",
+        "components",
+        "rcl",
+        "vad",
+        "stt",
+        "tts",
+        "dotnet"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T02:54:06.457+00:00",
+      "releasesLast30Days": 3,
+      "dependencies": {
+        "directCount": 3,
+        "dependencies": [
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Speech.Abstractions",
+            "version": "[1.6.4, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.MarkItDotNet.Metadata",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1874,
+      "totalDownloads": 1876,
       "description": "Metadata extraction and enrichment for ElBruno.MarkItDotNet ingestion pipelines. Provides title, author, language detection, document type tagging, and heading normalization.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -4259,7 +4259,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 1619,
+      "totalDownloads": 1622,
       "description": "OpenTelemetry observability instrumentation for ElBruno.LocalEmbeddings \u2014 distributed tracing, metrics collection, and structured events for enterprise observability",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -4390,7 +4390,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "2.0.2",
-      "totalDownloads": 1332,
+      "totalDownloads": 1352,
       "description": "Hermes.NET: Distributed agent runtime with skills, tools, memory, and observability.",
       "authors": "Bruno Capuano,Copilot",
       "projectUrl": "https://github.com/elbruno/HermesNET",
@@ -4412,7 +4412,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 1722,
+      "totalDownloads": 1740,
       "description": "Azure OpenAI fallback integration for ElBruno.LocalEmbeddings \u2014 try local embeddings first, fall back to Azure on failure",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -4516,7 +4516,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1552,
+      "totalDownloads": 1554,
       "description": "Microsoft.Extensions.AI integration for MemPalace.NET with ONNX embeddings (ElBruno.LocalEmbeddings) and Ollama/OpenAI support.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -4586,7 +4586,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 1418,
+      "totalDownloads": 1431,
       "description": "Silero VAD-based IVoiceActivityDetector implementation for ElBruno.Realtime. Provides local voice activity detection using Silero VAD v5 ONNX model with automatic download. Detects speech segments in continuous audio streams.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -4676,7 +4676,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 1466,
+      "totalDownloads": 1484,
       "description": "Whisper-based ISpeechToTextClient implementation for ElBruno.Realtime. Provides local speech-to-text using Whisper.net with automatic GGML model download. Supports tiny.en (fast) and base.en (accurate) models.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -4775,7 +4775,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "2.0.2",
-      "totalDownloads": 1327,
+      "totalDownloads": 1329,
       "description": "HermesNET distributed agent runtime components.",
       "authors": "Bruno Capuano,Copilot",
       "projectUrl": "https://github.com/elbruno/HermesNET",
@@ -4839,11 +4839,63 @@
       }
     },
     {
+      "packageId": "ElBruno.MarkItDotNet.Evals",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 1320,
+      "description": "Evaluation helpers for conversion quality, completeness, and markdown readiness in ElBruno.MarkItDotNet pipelines.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "evals",
+        "evaluation",
+        "quality",
+        "ingestion"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:30.79+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "MemPalace.Search",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1262,
+      "totalDownloads": 1264,
       "description": "Semantic and hybrid search for MemPalace.NET with vector similarity, keyword boosting, and optional reranking.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -4894,117 +4946,11 @@
       }
     },
     {
-      "packageId": "ElBruno.MarkItDotNet.Evals",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 1317,
-      "description": "Evaluation helpers for conversion quality, completeness, and markdown readiness in ElBruno.MarkItDotNet pipelines.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
-      "tags": [
-        "markdown",
-        "evals",
-        "evaluation",
-        "quality",
-        "ingestion"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-19T22:47:30.79+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.QwenTTS.BlazorComponents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.11.0",
-      "totalDownloads": 1397,
-      "description": "Reusable Blazor components for ElBruno.QwenTTS text-to-speech and voice cloning UIs.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
-      "tags": [
-        "blazor",
-        "components",
-        "tts",
-        "qwen",
-        "voice-cloning",
-        "onnx",
-        "ui"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-14T15:10:03.757+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AspNetCore.Components.Web",
-            "version": "[8.0.28, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AspNetCore.Components.Web",
-            "version": "[8.0.28, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MAF.FoundryLocal.Adapter",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.0",
-      "totalDownloads": 1409,
+      "totalDownloads": 1414,
       "description": "Foundry Local adapters for Microsoft.Extensions.AI IChatClient, embeddings, and typed decision models.",
       "authors": "El Bruno",
       "projectUrl": "https://github.com/elbruno/ElBruno.MAF.FoundryLocal",
@@ -5059,11 +5005,65 @@
       }
     },
     {
+      "packageId": "ElBruno.QwenTTS.BlazorComponents",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.11.0",
+      "totalDownloads": 1399,
+      "description": "Reusable Blazor components for ElBruno.QwenTTS text-to-speech and voice cloning UIs.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
+      "tags": [
+        "blazor",
+        "components",
+        "tts",
+        "qwen",
+        "voice-cloning",
+        "onnx",
+        "ui"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-14T15:10:03.757+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AspNetCore.Components.Web",
+            "version": "[8.0.28, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AspNetCore.Components.Web",
+            "version": "[8.0.28, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.AI.Decisions.Jev",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.0",
-      "totalDownloads": 1035,
+      "totalDownloads": 1038,
       "description": ".NET 10 client for TypeSafe AI Jev and local Laya typed decisions: Choice, Score, Noul, model discovery, and Microsoft.Extensions.AI tools, routing and assessments. Live TypeSafe compatibility is unverified; evaluate before production use.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
@@ -5107,7 +5107,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 1196,
+      "totalDownloads": 1203,
       "description": "A .NET library for running NVIDIA PersonaPlex-7B-v1 half-duplex, turn-based speech-to-speech locally using a file-based ONNX Runtime pipeline. Supports automatic model download from HuggingFace, voice presets, persona control, and native C# inference \u2014 no Python dependency.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.PersonaPlex",
@@ -5193,11 +5193,43 @@
       }
     },
     {
+      "packageId": "ElBruno.Reranking",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.6.0",
+      "totalDownloads": 1189,
+      "description": "A .NET library for semantic reranking of search results using BGE and Claude backends",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Reranking",
+      "tags": [
+        "reranking",
+        "semantic-search",
+        "bge",
+        "claude",
+        "ai"
+      ],
+      "listed": true,
+      "publishedDate": "2026-08-04T21:09:00.23+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": {
+        "directCount": 1,
+        "dependencies": [
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.17.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.ModelContextProtocol.MCPToolRouter",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.3",
-      "totalDownloads": 1314,
+      "totalDownloads": 1320,
       "description": "Semantic routing for Model Context Protocol (MCP) tool definitions using local embeddings. Indexes MCP tools and returns the most relevant tools for a given prompt via vector search.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.ModelContextProtocol",
@@ -5314,43 +5346,11 @@
       }
     },
     {
-      "packageId": "ElBruno.Reranking",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.6.0",
-      "totalDownloads": 1179,
-      "description": "A .NET library for semantic reranking of search results using BGE and Claude backends",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Reranking",
-      "tags": [
-        "reranking",
-        "semantic-search",
-        "bge",
-        "claude",
-        "ai"
-      ],
-      "listed": true,
-      "publishedDate": "2026-08-04T21:09:00.23+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": {
-        "directCount": 1,
-        "dependencies": [
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.17.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.BlazorComponents",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 1256,
+      "totalDownloads": 1260,
       "description": "Blazor UI components for ElBruno.LocalEmbeddings \u2014 model status cards, embedding explorer, semantic search box, similarity meter, and more",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -5422,81 +5422,11 @@
       }
     },
     {
-      "packageId": "MemPalace.Agents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.15.2",
-      "totalDownloads": 1152,
-      "description": "Microsoft Agent Framework integration for MemPalace.NET with per-agent memory diaries.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
-      "tags": [
-        "ai",
-        "agents",
-        "memory",
-        "rag",
-        "mcp",
-        "dotnet",
-        "embeddings",
-        "palace"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-08T21:55:10.393+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": {
-        "directCount": 8,
-        "dependencies": [
-          {
-            "id": "MemPalace.Ai",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "MemPalace.Core",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "MemPalace.KnowledgeGraph",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "MemPalace.Mcp",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "MemPalace.Search",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Agents.AI",
-            "version": "[1.3.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Hosting",
-            "version": "[10.0.7, )",
-            "isLatest": true
-          },
-          {
-            "id": "YamlDotNet",
-            "version": "[16.3.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalLLMs.Decisions",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.24.3",
-      "totalDownloads": 1065,
+      "totalDownloads": 1077,
       "description": "Local System One decision models for ElBruno.LocalLLMs. Typed choice, score and yes/no decisions with probabilities in a single forward pass, running fully in-process on ONNX Runtime with no server and no Python.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
@@ -5568,12 +5498,12 @@
       }
     },
     {
-      "packageId": "mempalacenet-bench",
+      "packageId": "MemPalace.Agents",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1240,
-      "description": "Benchmark tool for MemPalace.NET testing search quality on LongMemEval and other memory datasets.",
+      "totalDownloads": 1163,
+      "description": "Microsoft Agent Framework integration for MemPalace.NET with per-agent memory diaries.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
       "tags": [
@@ -5587,16 +5517,62 @@
         "palace"
       ],
       "listed": true,
-      "publishedDate": "2026-05-08T21:55:18.727+00:00",
+      "publishedDate": "2026-05-08T21:55:10.393+00:00",
       "releasesLast30Days": 0,
-      "dependencies": null
+      "dependencies": {
+        "directCount": 8,
+        "dependencies": [
+          {
+            "id": "MemPalace.Ai",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.Core",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.KnowledgeGraph",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.Mcp",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.Search",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Agents.AI",
+            "version": "[1.3.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Hosting",
+            "version": "[10.0.7, )",
+            "isLatest": true
+          },
+          {
+            "id": "YamlDotNet",
+            "version": "[16.3.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
     },
     {
       "packageId": "ElBruno.MarkItDotNet.Security",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 1249,
+      "totalDownloads": 1255,
       "description": "Security scanning and policy evaluation helpers for ElBruno.MarkItDotNet pipelines.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -5660,12 +5636,12 @@
       }
     },
     {
-      "packageId": "mempalacenet",
+      "packageId": "mempalacenet-bench",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1223,
-      "description": "Command-line tool for MemPalace.NET \u2014 local-first AI memory with wings/rooms/drawers hierarchy.",
+      "totalDownloads": 1251,
+      "description": "Benchmark tool for MemPalace.NET testing search quality on LongMemEval and other memory datasets.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
       "tags": [
@@ -5679,7 +5655,7 @@
         "palace"
       ],
       "listed": true,
-      "publishedDate": "2026-05-08T21:55:24.083+00:00",
+      "publishedDate": "2026-05-08T21:55:18.727+00:00",
       "releasesLast30Days": 0,
       "dependencies": null
     },
@@ -5688,7 +5664,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "2.0.2",
-      "totalDownloads": 1230,
+      "totalDownloads": 1244,
       "description": "HermesNET distributed agent runtime components.",
       "authors": "Bruno Capuano,Copilot",
       "projectUrl": "https://github.com/elbruno/HermesNET",
@@ -5717,52 +5693,35 @@
       }
     },
     {
-      "packageId": "ElBruno.AI.Decisions.Ollama",
+      "packageId": "mempalacenet",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 1074,
-      "description": "Local System One decision models for ElBruno.AI.Decisions through Ollama v0.35.0 or later: native Choice, Score, and Assess probabilities. Confidence is not calibrated correctness. Tentative early access.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "latestVersion": "0.15.2",
+      "totalDownloads": 1224,
+      "description": "Command-line tool for MemPalace.NET \u2014 local-first AI memory with wings/rooms/drawers hierarchy.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
       "tags": [
         "ai",
-        "decision",
-        "ollama",
-        "local",
-        "offline",
-        "classification",
-        "routing",
+        "agents",
+        "memory",
+        "rag",
+        "mcp",
         "dotnet",
-        "tentative"
+        "embeddings",
+        "palace"
       ],
       "listed": true,
-      "publishedDate": "2026-11-26T02:21:40.843+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 2,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.10.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
+      "publishedDate": "2026-05-08T21:55:24.083+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
     },
     {
       "packageId": "ElBruno.LocalEmbeddings.EmbeddingGemma",
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.9",
-      "totalDownloads": 1074,
+      "totalDownloads": 1110,
       "description": "Local text embedding generation using Google\u0027s EmbeddingGemma 2 model and ONNX Runtime",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
@@ -5893,11 +5852,52 @@
       }
     },
     {
+      "packageId": "ElBruno.AI.Decisions.Ollama",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.10.0",
+      "totalDownloads": 1083,
+      "description": "Local System One decision models for ElBruno.AI.Decisions through Ollama v0.35.0 or later: native Choice, Score, and Assess probabilities. Confidence is not calibrated correctness. Tentative early access.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "ollama",
+        "local",
+        "offline",
+        "classification",
+        "routing",
+        "dotnet",
+        "tentative"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-26T02:21:40.843+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 2,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.10.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "MemPalace.Mcp",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1162,
+      "totalDownloads": 1165,
       "description": "Model Context Protocol (MCP) server for MemPalace.NET exposing memory operations as MCP tools.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -5952,7 +5952,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 1134,
+      "totalDownloads": 1145,
       "description": "Content ingestion pipeline for MemPalace.NET with filesystem and conversation transcript miners.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -6002,7 +6002,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.1",
-      "totalDownloads": 942,
+      "totalDownloads": 945,
       "description": "Lightweight, zero-dependency BM25 full-text search for .NET. Index millions of documents and search in milliseconds. Perfect for RAG systems, knowledge bases, and hybrid search pipelines.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/ElBruno/ElBruno.BM25",
@@ -6029,7 +6029,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 993,
+      "totalDownloads": 1005,
       "description": "Source connector abstractions and filesystem connector for ElBruno.MarkItDotNet ingestion pipelines.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -6076,7 +6076,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.0.2",
-      "totalDownloads": 1071,
+      "totalDownloads": 1083,
       "description": "C# 14-ready extension library for OllamaSharp that adds configurable timeout support to OllamaApiClient. Provides fluent, builder pattern, and functional configuration styles for managing timeouts in long-running LLM inference operations.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno.OllamaSharp.Extensions",
@@ -6111,7 +6111,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.7.3",
-      "totalDownloads": 908,
+      "totalDownloads": 920,
       "description": "Reusable Blazor components for ElBruno.Text2Image generation experiences.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Text2Image",
@@ -6178,7 +6178,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.0.0",
-      "totalDownloads": 1004,
+      "totalDownloads": 1017,
       "description": "Windows system tray app to toggle taskbar date/time visibility. Context menu \u002B Ctrl\u002BAlt\u002BT hotkey.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.ClockTray",
@@ -6199,7 +6199,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 880,
+      "totalDownloads": 894,
       "description": "Generate and display QR codes in the console using Unicode block characters. Optimized for terminal output with 2:1 aspect ratio correction. Perfect for CLI tools and terminal applications.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator.CLI",
@@ -6245,7 +6245,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 986,
+      "totalDownloads": 998,
       "description": "Opt-in local multilingual Parakeet TDT v3 speech recognition with ONNX Runtime.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -6327,7 +6327,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 781,
+      "totalDownloads": 793,
       "description": "Azure Blob Storage source connector for ElBruno.MarkItDotNet ingestion pipelines.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -6420,7 +6420,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 855,
+      "totalDownloads": 864,
       "description": "Ollama Phonon text-to-speech provider for Microsoft.Extensions.AI.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -6472,7 +6472,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.6.4",
-      "totalDownloads": 909,
+      "totalDownloads": 916,
       "description": "Opt-in local multilingual Whisper large-v3 speech recognition with whisper.cpp CPU inference.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
@@ -6565,11 +6565,33 @@
       }
     },
     {
+      "packageId": "ElBruno.AgentsOrchestration.Abstractions",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.5.5",
+      "totalDownloads": 777,
+      "description": "Core abstractions for multi-agent orchestration with the Microsoft Agent Framework. Includes agent roles, configuration, IAgentClient interface, session factory, and instruction loading utilities.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "",
+      "tags": [
+        "ai",
+        "agents",
+        "orchestration",
+        "microsoft-agent-framework",
+        "copilot",
+        "abstractions"
+      ],
+      "listed": true,
+      "publishedDate": "2026-02-28T18:06:02.633+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
+    },
+    {
       "packageId": "ElBruno.QwenTTS.Realtime",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 794,
+      "totalDownloads": 799,
       "description": "Bridge between ElBruno.QwenTTS and ElBruno.Realtime \u2014 provides ITextToSpeechClient adapter and DI extensions for QwenTTS integration with the real-time conversation pipeline.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -6635,33 +6657,11 @@
       }
     },
     {
-      "packageId": "ElBruno.AgentsOrchestration.Abstractions",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.5.5",
-      "totalDownloads": 767,
-      "description": "Core abstractions for multi-agent orchestration with the Microsoft Agent Framework. Includes agent roles, configuration, IAgentClient interface, session factory, and instruction loading utilities.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "",
-      "tags": [
-        "ai",
-        "agents",
-        "orchestration",
-        "microsoft-agent-framework",
-        "copilot",
-        "abstractions"
-      ],
-      "listed": true,
-      "publishedDate": "2026-02-28T18:06:02.633+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.S1Mini",
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.2.1",
-      "totalDownloads": 819,
+      "totalDownloads": 824,
       "description": "Local ASR transcript normalizer for .NET, wrapping superwhisper/s1-mini (0.6B Qwen3 fine-tune) via ONNX Runtime GenAI. Auto-downloads the INT4 ONNX model from HuggingFace and exposes a TranscriptNormalizer API plus IChatClient.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.S1Mini",
@@ -6743,7 +6743,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.15.2",
-      "totalDownloads": 734,
+      "totalDownloads": 735,
       "description": "Performance diagnostics and SLA validation utilities for MemPalace.NET \u2014 percentile calculation, latency tracking, and benchmark reporting.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
@@ -6767,7 +6767,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.5",
-      "totalDownloads": 756,
+      "totalDownloads": 764,
       "description": "Ultralight multi-agent orchestration engine for the Microsoft Agent Framework. Implements a 6-step pipeline (Plan, Parse, Execute, Verify, Review, Report) with event streaming via System.Threading.Channels.",
       "authors": "Bruno Capuano",
       "projectUrl": "",
@@ -6801,7 +6801,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 700,
+      "totalDownloads": 702,
       "description": "Bridge between KokoroSharp and ElBruno.Realtime \u2014 provides ITextToSpeechClient adapter and DI extensions for Kokoro TTS integration with the real-time conversation pipeline.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -6871,7 +6871,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 705,
+      "totalDownloads": 707,
       "description": "Bridge between ElBruno.VibeVoiceTTS and ElBruno.Realtime \u2014 provides ITextToSpeechClient adapter and DI extensions for VibeVoiceTTS integration with the real-time conversation pipeline.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -6941,7 +6941,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.2",
-      "totalDownloads": 654,
+      "totalDownloads": 656,
       "description": "AI Testing and Evaluation Toolkit for .NET",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno-ai-evaluation",
@@ -6979,7 +6979,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 600,
+      "totalDownloads": 603,
       "description": "Fluent API builders for structured QR code payloads: WiFi, vCard, Email, SMS, Geographic coordinates, and URLs.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator",
@@ -7003,7 +7003,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 568,
+      "totalDownloads": 574,
       "description": "Generate QR codes as resolution-independent SVG markup. Perfect for web, email, documents, and print.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator",
@@ -7046,7 +7046,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.2",
-      "totalDownloads": 489,
+      "totalDownloads": 495,
       "description": "Synthetic data generation for AI evaluation testing in .NET",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno-ai-evaluation",
@@ -7084,7 +7084,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 400,
+      "totalDownloads": 404,
       "description": "Server-backed Blazor UI shell for ElBruno.PersonaPlex. Includes reusable Razor components for half-duplex, turn-based speech-to-speech experiences on top of the existing file-based PersonaPlex pipeline.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.PersonaPlex",
@@ -7137,7 +7137,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 510,
+      "totalDownloads": 513,
       "description": "Global dotnet tool for command-line QR code generation in console, SVG, PNG, JPEG, ASCII, or PDF formats.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "",
@@ -7161,7 +7161,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.2",
-      "totalDownloads": 505,
+      "totalDownloads": 507,
       "description": "Reporting and persistence for ElBruno.AI.Evaluation",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno-ai-evaluation",
@@ -7199,7 +7199,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.5.2",
-      "totalDownloads": 480,
+      "totalDownloads": 482,
       "description": "xUnit integration for ElBruno.AI.Evaluation",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/elbruno-ai-evaluation",
@@ -7237,7 +7237,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 461,
+      "totalDownloads": 464,
       "description": "Generate PDF documents with embedded QR codes using PDFsharp.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator",
@@ -7309,7 +7309,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.0",
-      "totalDownloads": 353,
+      "totalDownloads": 359,
       "description": "Roslyn incremental source generator for ElBruno.AotMapper. Generates compile-time DTO mapping code.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "",
@@ -7332,7 +7332,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 433,
+      "totalDownloads": 436,
       "description": "Generate QR codes as PNG or JPEG bitmaps using SkiaSharp.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator",
@@ -7405,7 +7405,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "1.1.1",
-      "totalDownloads": 434,
+      "totalDownloads": 441,
       "description": "Generate QR codes as ASCII art text. Perfect for legacy terminals, text files, and embedded output.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator",
@@ -7448,7 +7448,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.0",
-      "totalDownloads": 380,
+      "totalDownloads": 386,
       "description": "AOT-friendly source-generator-based DTO mapper for .NET. Core attributes and abstractions.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "",
@@ -7471,7 +7471,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.9.5",
-      "totalDownloads": 362,
+      "totalDownloads": 366,
       "description": "Parse Markdown into structured MarkItDotNet documents using Markdig.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
@@ -7528,7 +7528,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.1",
-      "totalDownloads": 395,
+      "totalDownloads": 403,
       "description": "Reusable Blazor components for ElBruno.Whisper speech-to-text experiences, including model selection, live transcript viewing, and file transcription workflows.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.Whisper",
@@ -7572,7 +7572,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.7.0",
-      "totalDownloads": 369,
+      "totalDownloads": 375,
       "description": "Core graph extraction, graph modeling, clustering, and export pipeline for graphify-dotnet.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/graphify-dotnet",
@@ -7608,7 +7608,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.0",
-      "totalDownloads": 318,
+      "totalDownloads": 324,
       "description": "Entity Framework Core integration for ElBruno.AotMapper. Projection helpers for supported patterns.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "",
@@ -7656,7 +7656,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.1.0",
-      "totalDownloads": 313,
+      "totalDownloads": 316,
       "description": "CLI tool for validating skills and generating prompt XML.",
       "authors": "elbruno",
       "projectUrl": "https://github.com/elbruno/elbruno-agentskills",
@@ -7679,7 +7679,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.0",
-      "totalDownloads": 309,
+      "totalDownloads": 315,
       "description": "ASP.NET Core integration for ElBruno.AotMapper. DI registration and convenience extensions.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "",
@@ -7726,7 +7726,7 @@
       "retired": false,
       "deprecated": true,
       "latestVersion": "0.6.0",
-      "totalDownloads": 306,
+      "totalDownloads": 312,
       "description": "Tentative early-access .NET 10 client for TypeSafe AI Jev and local Laya typed decisions: Choice, Score, Noul, model discovery, and Microsoft.Extensions.AI tools, routing and assessments. Live TypeSafe compatibility is unverified; evaluate before production use.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.AI.Jev",
@@ -7767,7 +7767,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.1.0",
-      "totalDownloads": 275,
+      "totalDownloads": 278,
       "description": "Core models, parser, validator, and prompt generator for the Agent Skills specification.",
       "authors": "elbruno",
       "projectUrl": "https://github.com/elbruno/elbruno-agentskills",
@@ -7801,7 +7801,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.0",
-      "totalDownloads": 255,
+      "totalDownloads": 259,
       "description": "Provider-neutral typed decisions using cached decision models through the Microsoft Foundry Local SDK.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
@@ -7840,7 +7840,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.12.1",
-      "totalDownloads": 214,
+      "totalDownloads": 219,
       "description": "Ready-to-use Blazor Razor components for real-time audio conversation UIs built on the ElBruno.Realtime pluggable pipeline (VAD \u002B STT \u002B LLM \u002B TTS). Includes ConversationTimeline, RealtimeSessionPanel, AudioLevelMeter, SessionControls, and LatencyMonitor.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
@@ -7913,7 +7913,7 @@
       "retired": true,
       "deprecated": true,
       "latestVersion": "0.3.0",
-      "totalDownloads": 250,
+      "totalDownloads": 255,
       "description": "Core library for GitHub Copilot CLI Monitor. Provides event processing and systray notification capabilities.",
       "authors": "El Bruno",
       "projectUrl": "https://github.com/elbruno/ElBruno.CopilotCLIMonitor",
@@ -7975,7 +7975,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.10.0",
-      "totalDownloads": 128,
+      "totalDownloads": 133,
       "description": "Local Llama App System One decision models for text, images and audio. Confidence is not calibrated correctness.",
       "authors": "Bruno Capuano (ElBruno)",
       "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
@@ -8014,7 +8014,7 @@
       "retired": false,
       "deprecated": false,
       "latestVersion": "0.6.0",
-      "totalDownloads": 148,
+      "totalDownloads": 150,
       "description": "Blazor components for semantic reranking UIs.",
       "authors": "Bruno Capuano",
       "projectUrl": "https://github.com/elbruno/ElBruno.Reranking",
