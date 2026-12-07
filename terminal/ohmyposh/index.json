@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T17:52:13.8842831+00:00",
-  "totalRepos": 29,
+  "generatedAt": "2026-12-07T22:51:00.118948+00:00",
+  "totalRepos": 28,
   "profiles": [
     {
       "repo": "elbruno/ElBruno.MarkItDotNet",
@@ -105,16 +105,16 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "elbruno/ElBruno.ModelContextProtocol",
-      "configFile": "elbruno-ElBruno.ModelContextProtocol.json",
-      "accentColor": "#C3627F",
-      "icon": "\uD83D\uDD0C"
-    },
-    {
       "repo": "elbruno/ElBruno.Reranking",
       "configFile": "elbruno-ElBruno.Reranking.json",
       "accentColor": "#A97061",
       "icon": "\uD83D\uDD37"
+    },
+    {
+      "repo": "elbruno/ElBruno.ModelContextProtocol",
+      "configFile": "elbruno-ElBruno.ModelContextProtocol.json",
+      "accentColor": "#C3627F",
+      "icon": "\uD83D\uDD0C"
     },
     {
       "repo": "ElBruno/ElBruno.BM25",
@@ -151,12 +151,6 @@
       "configFile": "elbruno-ElBruno.QRCodeGenerator.json",
       "accentColor": "#B85C5B",
       "icon": "\uD83D\uDCF7"
-    },
-    {
-      "repo": "elbruno/ElBruno.AI.Jev",
-      "configFile": "elbruno-ElBruno.AI.Jev.json",
-      "accentColor": "#8E54D1",
-      "icon": "\uD83D\uDD37"
     },
     {
       "repo": "elbruno/openclawnet",
