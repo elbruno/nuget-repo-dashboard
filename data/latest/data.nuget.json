@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:22:00.9551833+00:00",
+  "generatedAt": "2026-12-10T00:04:05.3488258+00:00",
   "packages": [
     {
       "packageId": "ElBruno.MarkItDotNet",
@@ -965,60 +965,6 @@
       }
     },
     {
-      "packageId": "ElBruno.Speech.Abstractions",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.6.4",
-      "totalDownloads": 5457,
-      "description": "Core abstractions for ElBruno.Speech \u2014 audio types, provider contracts, session interfaces, and error types.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
-      "tags": [
-        "speech",
-        "audio",
-        "vad",
-        "stt",
-        "tts",
-        "meai",
-        "dotnet"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T02:54:04.967+00:00",
-      "releasesLast30Days": 3,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[10.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[10.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[10.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.Text2Image.Foundry",
       "retired": false,
       "deprecated": false,
@@ -1085,6 +1031,60 @@
           {
             "id": "Microsoft.Extensions.Http",
             "version": "[8.0.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.Speech.Abstractions",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.4",
+      "totalDownloads": 5457,
+      "description": "Core abstractions for ElBruno.Speech \u2014 audio types, provider contracts, session interfaces, and error types.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Speech",
+      "tags": [
+        "speech",
+        "audio",
+        "vad",
+        "stt",
+        "tts",
+        "meai",
+        "dotnet"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T02:54:04.967+00:00",
+      "releasesLast30Days": 3,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[10.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[10.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[10.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
             "isLatest": true
           }
         ],
@@ -2054,6 +2054,52 @@
       }
     },
     {
+      "packageId": "ElBruno.AI.Decisions.Foundry",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.10.0",
+      "totalDownloads": 3433,
+      "description": "Typed text and image decisions on Microsoft Foundry: Microsoft-Decision-1 through SystemOne and gpt-6-luna through the Azure OpenAI Decisions API.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "foundry",
+        "gpt-6-luna",
+        "microsoft-decision-1",
+        "classification",
+        "routing",
+        "dotnet",
+        "tentative"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-26T02:21:39.49+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 3,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.10.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Azure.Identity",
+            "version": "[1.21.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.Speech.Pipeline",
       "retired": false,
       "deprecated": false,
@@ -2238,52 +2284,6 @@
           {
             "id": "Microsoft.ML.OnnxRuntime",
             "version": "[1.24.2, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.AI.Decisions.Foundry",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 3433,
-      "description": "Typed text and image decisions on Microsoft Foundry: Microsoft-Decision-1 through SystemOne and gpt-6-luna through the Azure OpenAI Decisions API.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "foundry",
-        "gpt-6-luna",
-        "microsoft-decision-1",
-        "classification",
-        "routing",
-        "dotnet",
-        "tentative"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-26T02:21:39.49+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 3,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.10.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Azure.Identity",
-            "version": "[1.21.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
             "isLatest": true
           }
         ],
@@ -2644,111 +2644,6 @@
       "dependencies": null
     },
     {
-      "packageId": "ElBruno.LocalEmbeddings.Npu.Qualcomm",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.6.9",
-      "totalDownloads": 2899,
-      "description": "Qualcomm Snapdragon X NPU-accelerated local embedding generation using QNN and ONNX Runtime",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
-      "tags": [
-        "embeddings",
-        "onnx",
-        "ai",
-        "local",
-        "npu",
-        "qualcomm",
-        "snapdragon",
-        "qnn",
-        "hardware-acceleration",
-        "microsoft-extensions-ai",
-        "sentence-transformers",
-        "nlp",
-        "machine-learning"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T00:36:31.463+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 14,
-        "dependencies": [
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime.QNN",
-            "version": "[1.24.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime.QNN",
-            "version": "[1.24.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime.QNN",
-            "version": "[1.24.4, )",
-            "isLatest": true
-          },
-          {
-            "id": "System.Diagnostics.DiagnosticSource",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.Npu.Intel",
       "retired": false,
       "deprecated": false,
@@ -2972,6 +2867,111 @@
           {
             "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
             "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.LocalEmbeddings.Npu.Qualcomm",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.6.9",
+      "totalDownloads": 2899,
+      "description": "Qualcomm Snapdragon X NPU-accelerated local embedding generation using QNN and ONNX Runtime",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
+      "tags": [
+        "embeddings",
+        "onnx",
+        "ai",
+        "local",
+        "npu",
+        "qualcomm",
+        "snapdragon",
+        "qnn",
+        "hardware-acceleration",
+        "microsoft-extensions-ai",
+        "sentence-transformers",
+        "nlp",
+        "machine-learning"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T00:36:31.463+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 14,
+        "dependencies": [
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime.QNN",
+            "version": "[1.24.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime.QNN",
+            "version": "[1.24.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime.QNN",
+            "version": "[1.24.4, )",
+            "isLatest": true
+          },
+          {
+            "id": "System.Diagnostics.DiagnosticSource",
+            "version": "[10.0.5, )",
             "isLatest": true
           }
         ],
@@ -3680,6 +3680,59 @@
       "dependencies": null
     },
     {
+      "packageId": "ElBruno.LocalLLMs.BlazorComponents",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.24.3",
+      "totalDownloads": 1929,
+      "description": "Blazor UI components for ElBruno.LocalLLMs \u2014 model status cards, chat boxes, download management, environment diagnostics, RAG playground and more.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
+      "tags": [
+        "blazor",
+        "llm",
+        "onnx",
+        "ai",
+        "local",
+        "chat",
+        "components",
+        "phi",
+        "qwen",
+        "llama",
+        "rag"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T04:42:15.4+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "ElBruno.LocalLLMs.Rag",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs.Rag",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.LocalLLMs",
+            "version": "[0.24.3, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.PresenterTimer",
       "retired": false,
       "deprecated": false,
@@ -3699,6 +3752,41 @@
       "publishedDate": "2026-06-08T17:15:56.027+00:00",
       "releasesLast30Days": 0,
       "dependencies": null
+    },
+    {
+      "packageId": "ElBruno.AI.Decisions",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.10.0",
+      "totalDownloads": 1795,
+      "description": "Provider-neutral .NET 10 abstractions for AI decision models: Choice, Score, and Assess with probabilities and provider confidence. Providers: Microsoft-Decision-1 on Foundry, Ollama, and Jev.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "classification",
+        "routing",
+        "foundry",
+        "ollama",
+        "dotnet",
+        "microsoft-extensions-ai"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-26T02:21:38.127+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 1,
+        "dependencies": [
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
     },
     {
       "packageId": "ElBruno.MarkItDotNet.AzureSearch",
@@ -3816,59 +3904,6 @@
       }
     },
     {
-      "packageId": "ElBruno.LocalLLMs.BlazorComponents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.24.3",
-      "totalDownloads": 1929,
-      "description": "Blazor UI components for ElBruno.LocalLLMs \u2014 model status cards, chat boxes, download management, environment diagnostics, RAG playground and more.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
-      "tags": [
-        "blazor",
-        "llm",
-        "onnx",
-        "ai",
-        "local",
-        "chat",
-        "components",
-        "phi",
-        "qwen",
-        "llama",
-        "rag"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T04:42:15.4+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "ElBruno.LocalLLMs.Rag",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs.Rag",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalLLMs",
-            "version": "[0.24.3, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.DocumentIntelligence",
       "retired": false,
       "deprecated": false,
@@ -3945,41 +3980,6 @@
           {
             "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
             "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.AI.Decisions",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 1795,
-      "description": "Provider-neutral .NET 10 abstractions for AI decision models: Choice, Score, and Assess with probabilities and provider confidence. Providers: Microsoft-Decision-1 on Foundry, Ollama, and Jev.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "classification",
-        "routing",
-        "foundry",
-        "ollama",
-        "dotnet",
-        "microsoft-extensions-ai"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-26T02:21:38.127+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 1,
-        "dependencies": [
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
             "isLatest": true
           }
         ],
@@ -4255,28 +4255,6 @@
       }
     },
     {
-      "packageId": "ElBruno.Hermes.Tool",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "2.0.2",
-      "totalDownloads": 1352,
-      "description": "Hermes.NET: Distributed agent runtime with skills, tools, memory, and observability.",
-      "authors": "Bruno Capuano,Copilot",
-      "projectUrl": "https://github.com/elbruno/HermesNET",
-      "tags": [
-        "agent",
-        "runtime",
-        "skills",
-        "tools",
-        "ai",
-        "distributed"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-23T17:21:37.62+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.OpenTelemetry",
       "retired": false,
       "deprecated": false,
@@ -4406,6 +4384,28 @@
         "outdatedCount": 0,
         "freshnessPercent": 100
       }
+    },
+    {
+      "packageId": "ElBruno.Hermes.Tool",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "2.0.2",
+      "totalDownloads": 1352,
+      "description": "Hermes.NET: Distributed agent runtime with skills, tools, memory, and observability.",
+      "authors": "Bruno Capuano,Copilot",
+      "projectUrl": "https://github.com/elbruno/HermesNET",
+      "tags": [
+        "agent",
+        "runtime",
+        "skills",
+        "tools",
+        "ai",
+        "distributed"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-23T17:21:37.62+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
     },
     {
       "packageId": "ElBruno.LocalEmbeddings.Azure",
@@ -4771,6 +4771,61 @@
       }
     },
     {
+      "packageId": "MemPalace.Search",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.15.2",
+      "totalDownloads": 1264,
+      "description": "Semantic and hybrid search for MemPalace.NET with vector similarity, keyword boosting, and optional reranking.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "rag",
+        "mcp",
+        "dotnet",
+        "embeddings",
+        "palace"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-08T21:55:12.457+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "MemPalace.Ai",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.Core",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.BM25",
+            "version": "[0.5.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Reranking",
+            "version": "[0.5.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.7, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.Hermes.Core",
       "retired": false,
       "deprecated": false,
@@ -4891,53 +4946,42 @@
       }
     },
     {
-      "packageId": "MemPalace.Search",
+      "packageId": "ElBruno.AI.Decisions.Jev",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "0.15.2",
-      "totalDownloads": 1264,
-      "description": "Semantic and hybrid search for MemPalace.NET with vector similarity, keyword boosting, and optional reranking.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
+      "latestVersion": "0.10.0",
+      "totalDownloads": 1038,
+      "description": ".NET 10 client for TypeSafe AI Jev and local Laya typed decisions: Choice, Score, Noul, model discovery, and Microsoft.Extensions.AI tools, routing and assessments. Live TypeSafe compatibility is unverified; evaluate before production use.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
       "tags": [
+        "jev",
+        "typesafe",
         "ai",
-        "agents",
-        "memory",
-        "rag",
-        "mcp",
         "dotnet",
-        "embeddings",
-        "palace"
+        "classification",
+        "decision",
+        "microsoft-extensions-ai"
       ],
       "listed": true,
-      "publishedDate": "2026-05-08T21:55:12.457+00:00",
-      "releasesLast30Days": 0,
+      "publishedDate": "2026-11-26T02:21:38.817+00:00",
+      "releasesLast30Days": 2,
       "dependencies": {
-        "directCount": 5,
+        "directCount": 3,
         "dependencies": [
           {
-            "id": "MemPalace.Ai",
-            "version": "[0.15.2, )",
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.10.0, )",
             "isLatest": true
           },
           {
-            "id": "MemPalace.Core",
-            "version": "[0.15.2, )",
+            "id": "Microsoft.Extensions.AI",
+            "version": "[11.0.0, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.BM25",
-            "version": "[0.5.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Reranking",
-            "version": "[0.5.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.7, )",
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
             "isLatest": true
           }
         ],
@@ -5059,42 +5103,74 @@
       }
     },
     {
-      "packageId": "ElBruno.AI.Decisions.Jev",
+      "packageId": "ElBruno.LocalLLMs.Decisions",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "0.10.0",
-      "totalDownloads": 1038,
-      "description": ".NET 10 client for TypeSafe AI Jev and local Laya typed decisions: Choice, Score, Noul, model discovery, and Microsoft.Extensions.AI tools, routing and assessments. Live TypeSafe compatibility is unverified; evaluate before production use.",
+      "latestVersion": "0.24.3",
+      "totalDownloads": 1077,
+      "description": "Local System One decision models for ElBruno.LocalLLMs. Typed choice, score and yes/no decisions with probabilities in a single forward pass, running fully in-process on ONNX Runtime with no server and no Python.",
       "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
       "tags": [
-        "jev",
-        "typesafe",
-        "ai",
-        "dotnet",
+        "decisions",
         "classification",
-        "decision",
-        "microsoft-extensions-ai"
+        "laya",
+        "kev",
+        "onnx",
+        "system-one",
+        "local-llm",
+        "routing",
+        "triage"
       ],
       "listed": true,
-      "publishedDate": "2026-11-26T02:21:38.817+00:00",
+      "publishedDate": "2026-11-18T04:42:15.723+00:00",
       "releasesLast30Days": 2,
       "dependencies": {
-        "directCount": 3,
+        "directCount": 9,
         "dependencies": [
           {
             "id": "ElBruno.AI.Decisions",
-            "version": "[0.10.0, )",
+            "version": "[0.8.0, )",
             "isLatest": true
           },
           {
-            "id": "Microsoft.Extensions.AI",
-            "version": "[11.0.0, )",
+            "id": "ElBruno.HuggingFace.Downloader",
+            "version": "[1.6.2, )",
             "isLatest": true
           },
           {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.32.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.Tokenizers",
+            "version": "[2.0.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.8.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.HuggingFace.Downloader",
+            "version": "[1.6.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.32.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.Tokenizers",
+            "version": "[2.0.1, )",
             "isLatest": true
           }
         ],
@@ -5185,114 +5261,6 @@
           {
             "id": "NAudio",
             "version": "[2.2.1, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.Reranking",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.6.0",
-      "totalDownloads": 1189,
-      "description": "A .NET library for semantic reranking of search results using BGE and Claude backends",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Reranking",
-      "tags": [
-        "reranking",
-        "semantic-search",
-        "bge",
-        "claude",
-        "ai"
-      ],
-      "listed": true,
-      "publishedDate": "2026-08-04T21:09:00.23+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": {
-        "directCount": 1,
-        "dependencies": [
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.17.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.LocalLLMs.Decisions",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.24.3",
-      "totalDownloads": 1077,
-      "description": "Local System One decision models for ElBruno.LocalLLMs. Typed choice, score and yes/no decisions with probabilities in a single forward pass, running fully in-process on ONNX Runtime with no server and no Python.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.LocalLLMs",
-      "tags": [
-        "decisions",
-        "classification",
-        "laya",
-        "kev",
-        "onnx",
-        "system-one",
-        "local-llm",
-        "routing",
-        "triage"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T04:42:15.723+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 9,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.8.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.HuggingFace.Downloader",
-            "version": "[1.6.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.32.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.Tokenizers",
-            "version": "[2.0.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.8.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.HuggingFace.Downloader",
-            "version": "[1.6.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.32.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.Tokenizers",
-            "version": "[2.0.1, )",
             "isLatest": true
           }
         ],
@@ -5422,74 +5390,30 @@
       }
     },
     {
-      "packageId": "ElBruno.LocalEmbeddings.BlazorComponents",
+      "packageId": "ElBruno.Reranking",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "1.6.9",
-      "totalDownloads": 1260,
-      "description": "Blazor UI components for ElBruno.LocalEmbeddings \u2014 model status cards, embedding explorer, semantic search box, similarity meter, and more",
+      "latestVersion": "0.6.0",
+      "totalDownloads": 1189,
+      "description": "A .NET library for semantic reranking of search results using BGE and Claude backends",
       "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Reranking",
       "tags": [
-        "embeddings",
-        "onnx",
-        "ai",
-        "local",
-        "blazor",
-        "components",
+        "reranking",
         "semantic-search",
-        "microsoft-extensions-ai",
-        "razor"
+        "bge",
+        "claude",
+        "ai"
       ],
       "listed": true,
-      "publishedDate": "2026-11-18T00:36:28.94+00:00",
-      "releasesLast30Days": 2,
+      "publishedDate": "2026-08-04T21:09:00.23+00:00",
+      "releasesLast30Days": 0,
       "dependencies": {
-        "directCount": 9,
+        "directCount": 1,
         "dependencies": [
           {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.LocalEmbeddings",
-            "version": "[1.6.9, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.VectorData.Abstractions",
-            "version": "[11.0.0, )",
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.17.0, )",
             "isLatest": true
           }
         ],
@@ -5568,123 +5492,74 @@
       }
     },
     {
-      "packageId": "ElBruno.MarkItDotNet.Security",
+      "packageId": "ElBruno.LocalEmbeddings.BlazorComponents",
       "retired": false,
       "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 1255,
-      "description": "Security scanning and policy evaluation helpers for ElBruno.MarkItDotNet pipelines.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "latestVersion": "1.6.9",
+      "totalDownloads": 1260,
+      "description": "Blazor UI components for ElBruno.LocalEmbeddings \u2014 model status cards, embedding explorer, semantic search box, similarity meter, and more",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/elbruno.localembeddings",
       "tags": [
-        "markdown",
-        "security",
-        "scanning",
-        "ingestion",
-        "pii",
-        "secrets"
+        "embeddings",
+        "onnx",
+        "ai",
+        "local",
+        "blazor",
+        "components",
+        "semantic-search",
+        "microsoft-extensions-ai",
+        "razor"
       ],
       "listed": true,
-      "publishedDate": "2026-11-19T22:47:33.247+00:00",
+      "publishedDate": "2026-11-18T00:36:28.94+00:00",
       "releasesLast30Days": 2,
       "dependencies": {
-        "directCount": 8,
+        "directCount": 9,
         "dependencies": [
           {
-            "id": "ElBruno.MarkItDotNet.Connectors",
-            "version": "[0.9.5, )",
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "id": "Microsoft.Extensions.AI.Abstractions",
             "version": "[11.0.0, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.MarkItDotNet.Connectors",
-            "version": "[0.9.5, )",
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.MarkItDotNet.Connectors",
-            "version": "[0.9.5, )",
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
             "isLatest": true
           },
           {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
             "isLatest": true
           },
           {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
+            "id": "ElBruno.LocalEmbeddings",
+            "version": "[1.6.9, )",
             "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "mempalacenet-bench",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.15.2",
-      "totalDownloads": 1251,
-      "description": "Benchmark tool for MemPalace.NET testing search quality on LongMemEval and other memory datasets.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
-      "tags": [
-        "ai",
-        "agents",
-        "memory",
-        "rag",
-        "mcp",
-        "dotnet",
-        "embeddings",
-        "palace"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-08T21:55:18.727+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
-      "packageId": "ElBruno.Hermes.Adapters",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "2.0.2",
-      "totalDownloads": 1244,
-      "description": "HermesNET distributed agent runtime components.",
-      "authors": "Bruno Capuano,Copilot",
-      "projectUrl": "https://github.com/elbruno/HermesNET",
-      "tags": [
-        "agent",
-        "runtime",
-        "skills",
-        "tools",
-        "ai",
-        "distributed"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-23T17:21:35.66+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": {
-        "directCount": 1,
-        "dependencies": [
+          },
           {
-            "id": "ElBruno.Hermes.Core",
-            "version": "[2.0.2, )",
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.VectorData.Abstractions",
+            "version": "[11.0.0, )",
             "isLatest": true
           }
         ],
@@ -5828,6 +5703,98 @@
       }
     },
     {
+      "packageId": "mempalacenet-bench",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.15.2",
+      "totalDownloads": 1251,
+      "description": "Benchmark tool for MemPalace.NET testing search quality on LongMemEval and other memory datasets.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "rag",
+        "mcp",
+        "dotnet",
+        "embeddings",
+        "palace"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-08T21:55:18.727+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
+    },
+    {
+      "packageId": "ElBruno.MarkItDotNet.Security",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 1255,
+      "description": "Security scanning and policy evaluation helpers for ElBruno.MarkItDotNet pipelines.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "security",
+        "scanning",
+        "ingestion",
+        "pii",
+        "secrets"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:33.247+00:00",
+      "releasesLast30Days": 2,
+      "dependencies": {
+        "directCount": 8,
+        "dependencies": [
+          {
+            "id": "ElBruno.MarkItDotNet.Connectors",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet.Connectors",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet.Connectors",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "mempalacenet",
       "retired": false,
       "deprecated": false,
@@ -5850,6 +5817,39 @@
       "publishedDate": "2026-05-08T21:55:24.083+00:00",
       "releasesLast30Days": 0,
       "dependencies": null
+    },
+    {
+      "packageId": "ElBruno.Hermes.Adapters",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "2.0.2",
+      "totalDownloads": 1244,
+      "description": "HermesNET distributed agent runtime components.",
+      "authors": "Bruno Capuano,Copilot",
+      "projectUrl": "https://github.com/elbruno/HermesNET",
+      "tags": [
+        "agent",
+        "runtime",
+        "skills",
+        "tools",
+        "ai",
+        "distributed"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-23T17:21:35.66+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": {
+        "directCount": 1,
+        "dependencies": [
+          {
+            "id": "ElBruno.Hermes.Core",
+            "version": "[2.0.2, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
     },
     {
       "packageId": "ElBruno.AI.Decisions.Ollama",
@@ -5998,33 +5998,6 @@
       }
     },
     {
-      "packageId": "ElBruno.BM25",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.5.1",
-      "totalDownloads": 945,
-      "description": "Lightweight, zero-dependency BM25 full-text search for .NET. Index millions of documents and search in milliseconds. Perfect for RAG systems, knowledge bases, and hybrid search pipelines.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/ElBruno/ElBruno.BM25",
-      "tags": [
-        "bm25",
-        "search",
-        "full-text",
-        "information-retrieval",
-        "nlp",
-        "rag",
-        "hybrid-search",
-        "fts",
-        "text-search",
-        "ranking",
-        "ir"
-      ],
-      "listed": true,
-      "publishedDate": "2026-07-04T16:20:59.463+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.Connectors",
       "retired": false,
       "deprecated": false,
@@ -6070,6 +6043,33 @@
         "outdatedCount": 0,
         "freshnessPercent": 100
       }
+    },
+    {
+      "packageId": "ElBruno.BM25",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.5.1",
+      "totalDownloads": 945,
+      "description": "Lightweight, zero-dependency BM25 full-text search for .NET. Index millions of documents and search in milliseconds. Perfect for RAG systems, knowledge bases, and hybrid search pipelines.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/ElBruno/ElBruno.BM25",
+      "tags": [
+        "bm25",
+        "search",
+        "full-text",
+        "information-retrieval",
+        "nlp",
+        "rag",
+        "hybrid-search",
+        "fts",
+        "text-search",
+        "ranking",
+        "ir"
+      ],
+      "listed": true,
+      "publishedDate": "2026-07-04T16:20:59.463+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
     },
     {
       "packageId": "ElBruno.OllamaSharp.Extensions",
@@ -6195,52 +6195,6 @@
       "dependencies": null
     },
     {
-      "packageId": "ElBruno.QRCodeGenerator.CLI",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.1.1",
-      "totalDownloads": 894,
-      "description": "Generate and display QR codes in the console using Unicode block characters. Optimized for terminal output with 2:1 aspect ratio correction. Perfect for CLI tools and terminal applications.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator.CLI",
-      "tags": [
-        "qrcode",
-        "qr",
-        "console",
-        "cli",
-        "terminal",
-        "unicode",
-        "barcode",
-        "generator",
-        "display"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-14T15:22:35.08+00:00",
-      "releasesLast30Days": 1,
-      "dependencies": {
-        "directCount": 3,
-        "dependencies": [
-          {
-            "id": "QRCoder",
-            "version": "[1.6.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "QRCoder",
-            "version": "[1.6.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "QRCoder",
-            "version": "[1.6.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.Speech.Stt.Parakeet",
       "retired": false,
       "deprecated": false,
@@ -6315,6 +6269,52 @@
           {
             "id": "Microsoft.ML.OnnxRuntime",
             "version": "[1.32.0, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.QRCodeGenerator.CLI",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.1.1",
+      "totalDownloads": 894,
+      "description": "Generate and display QR codes in the console using Unicode block characters. Optimized for terminal output with 2:1 aspect ratio correction. Perfect for CLI tools and terminal applications.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.QRCodeGenerator.CLI",
+      "tags": [
+        "qrcode",
+        "qr",
+        "console",
+        "cli",
+        "terminal",
+        "unicode",
+        "barcode",
+        "generator",
+        "display"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-14T15:22:35.08+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 3,
+        "dependencies": [
+          {
+            "id": "QRCoder",
+            "version": "[1.6.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "QRCoder",
+            "version": "[1.6.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "QRCoder",
+            "version": "[1.6.0, )",
             "isLatest": true
           }
         ],
@@ -6657,6 +6657,30 @@
       }
     },
     {
+      "packageId": "MemPalace.Diagnostics",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.15.2",
+      "totalDownloads": 735,
+      "description": "Performance diagnostics and SLA validation utilities for MemPalace.NET \u2014 percentile calculation, latency tracking, and benchmark reporting.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "rag",
+        "mcp",
+        "dotnet",
+        "embeddings",
+        "palace"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-08T21:55:11.447+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
+    },
+    {
       "packageId": "ElBruno.S1Mini",
       "retired": false,
       "deprecated": false,
@@ -6737,30 +6761,6 @@
         "outdatedCount": 0,
         "freshnessPercent": 100
       }
-    },
-    {
-      "packageId": "MemPalace.Diagnostics",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.15.2",
-      "totalDownloads": 735,
-      "description": "Performance diagnostics and SLA validation utilities for MemPalace.NET \u2014 percentile calculation, latency tracking, and benchmark reporting.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
-      "tags": [
-        "ai",
-        "agents",
-        "memory",
-        "rag",
-        "mcp",
-        "dotnet",
-        "embeddings",
-        "palace"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-08T21:55:11.447+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
     },
     {
       "packageId": "ElBruno.AgentsOrchestration.Orchestration",
@@ -7305,29 +7305,6 @@
       }
     },
     {
-      "packageId": "ElBruno.AotMapper.Generator",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.6.0",
-      "totalDownloads": 359,
-      "description": "Roslyn incremental source generator for ElBruno.AotMapper. Generates compile-time DTO mapping code.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "",
-      "tags": [
-        "aot",
-        "mapper",
-        "dto",
-        "source-generator",
-        "roslyn",
-        "analyzer",
-        "native-aot"
-      ],
-      "listed": true,
-      "publishedDate": "2026-04-19T13:12:26.4+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.QRCodeGenerator.Ascii",
       "retired": false,
       "deprecated": false,
@@ -7369,6 +7346,29 @@
         "outdatedCount": 0,
         "freshnessPercent": 100
       }
+    },
+    {
+      "packageId": "ElBruno.AotMapper.Generator",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.6.0",
+      "totalDownloads": 359,
+      "description": "Roslyn incremental source generator for ElBruno.AotMapper. Generates compile-time DTO mapping code.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "",
+      "tags": [
+        "aot",
+        "mapper",
+        "dto",
+        "source-generator",
+        "roslyn",
+        "analyzer",
+        "native-aot"
+      ],
+      "listed": true,
+      "publishedDate": "2026-04-19T13:12:26.4+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
     },
     {
       "packageId": "ElBruno.QRCodeGenerator.Image",
