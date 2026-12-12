@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:04:09.4652713+00:00",
+  "generatedAt": "2026-12-12T02:27:21.3383854+00:00",
   "totalRepos": 29,
   "profiles": [
     {
@@ -99,16 +99,16 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "elbruno/ElBruno.PersonaPlex",
-      "configFile": "elbruno-ElBruno.PersonaPlex.json",
-      "accentColor": "#7DBBB3",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "elbruno/ElBruno.ModelContextProtocol",
       "configFile": "elbruno-ElBruno.ModelContextProtocol.json",
       "accentColor": "#C3627F",
       "icon": "\uD83D\uDD0C"
+    },
+    {
+      "repo": "elbruno/ElBruno.PersonaPlex",
+      "configFile": "elbruno-ElBruno.PersonaPlex.json",
+      "accentColor": "#7DBBB3",
+      "icon": "\uD83D\uDD37"
     },
     {
       "repo": "elbruno/ElBruno.Reranking",
@@ -117,15 +117,15 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "ElBruno/ElBruno.BM25",
-      "configFile": "ElBruno-ElBruno.BM25.json",
-      "accentColor": "#556C55",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "elbruno/elbruno.OllamaSharp.Extensions",
       "configFile": "elbruno-elbruno.OllamaSharp.Extensions.json",
       "accentColor": "#ADA976",
+      "icon": "\uD83D\uDD37"
+    },
+    {
+      "repo": "ElBruno/ElBruno.BM25",
+      "configFile": "ElBruno-ElBruno.BM25.json",
+      "accentColor": "#556C55",
       "icon": "\uD83D\uDD37"
     },
     {
