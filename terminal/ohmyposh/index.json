@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:27:21.3383854+00:00",
+  "generatedAt": "2026-12-13T01:09:40.9293939+00:00",
   "totalRepos": 29,
   "profiles": [
     {
@@ -141,16 +141,16 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "elbruno/elbruno-ai-evaluation",
-      "configFile": "elbruno-elbruno-ai-evaluation.json",
-      "accentColor": "#5A99B2",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "elbruno/ElBruno.QRCodeGenerator",
       "configFile": "elbruno-ElBruno.QRCodeGenerator.json",
       "accentColor": "#B85C5B",
       "icon": "\uD83D\uDCF7"
+    },
+    {
+      "repo": "elbruno/elbruno-ai-evaluation",
+      "configFile": "elbruno-elbruno-ai-evaluation.json",
+      "accentColor": "#5A99B2",
+      "icon": "\uD83D\uDD37"
     },
     {
       "repo": "elbruno/ElBruno.AI.Jev",
