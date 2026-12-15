@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:52:23.7391606+00:00",
+  "generatedAt": "2026-12-15T06:36:11.8933022+00:00",
   "packages": [
     {
       "packageId": "ElBruno.MarkItDotNet",
@@ -24,7 +24,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:26.02+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 22,
         "dependencies": [
@@ -162,7 +162,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:29.66+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": null
     },
     {
@@ -184,7 +184,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:31.21+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -242,7 +242,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:32.43+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -301,7 +301,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:26.43+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -375,7 +375,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:04:26.363+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 7,
         "dependencies": [
@@ -440,7 +440,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:28.33+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 39,
         "dependencies": [
@@ -667,7 +667,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:10:01.89+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 17,
         "dependencies": [
@@ -783,7 +783,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:41.41+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 17,
         "dependencies": [
@@ -905,7 +905,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T04:42:14.667+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 10,
         "dependencies": [
@@ -984,7 +984,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:42.49+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -1058,7 +1058,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:04.967+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 5,
         "dependencies": [
@@ -1114,7 +1114,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:45.153+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -1172,7 +1172,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:06.01+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -1217,7 +1217,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:46.29+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -1316,7 +1316,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:43.78+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -1379,7 +1379,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:49.007+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": null
     },
     {
@@ -1417,7 +1417,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:32.077+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -1541,7 +1541,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T04:42:16.15+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -1611,7 +1611,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:30.577+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 12,
         "dependencies": [
@@ -1701,7 +1701,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:29.81+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 28,
         "dependencies": [
@@ -1894,7 +1894,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T04:42:15.02+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -1954,7 +1954,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:30.287+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -2074,7 +2074,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:18.53+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 17,
         "dependencies": [
@@ -2169,83 +2169,6 @@
       }
     },
     {
-      "packageId": "ElBruno.QwenTTS.VoiceCloning",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.11.0",
-      "totalDownloads": 3571,
-      "description": "Voice cloning extension for ElBruno.QwenTTS. Clone any voice from a 3-second audio sample using the Qwen3-TTS Base model with ECAPA-TDNN speaker encoder.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
-      "tags": [
-        "tts",
-        "text-to-speech",
-        "voice-cloning",
-        "qwen",
-        "onnx",
-        "ai",
-        "local",
-        "speech-synthesis",
-        "ecapa-tdnn",
-        "speaker-encoder"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-14T15:10:02.827+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 9,
-        "dependencies": [
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.HuggingFace.Downloader",
-            "version": "[1.6.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.24.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.HuggingFace.Downloader",
-            "version": "[1.6.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.24.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.HuggingFace.Downloader",
-            "version": "[1.6.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.ML.OnnxRuntime",
-            "version": "[1.24.2, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.AI.Decisions.Foundry",
       "retired": false,
       "deprecated": false,
@@ -2307,6 +2230,83 @@
       }
     },
     {
+      "packageId": "ElBruno.QwenTTS.VoiceCloning",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.11.0",
+      "totalDownloads": 3571,
+      "description": "Voice cloning extension for ElBruno.QwenTTS. Clone any voice from a 3-second audio sample using the Qwen3-TTS Base model with ECAPA-TDNN speaker encoder.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
+      "tags": [
+        "tts",
+        "text-to-speech",
+        "voice-cloning",
+        "qwen",
+        "onnx",
+        "ai",
+        "local",
+        "speech-synthesis",
+        "ecapa-tdnn",
+        "speaker-encoder"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-14T15:10:02.827+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 9,
+        "dependencies": [
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.HuggingFace.Downloader",
+            "version": "[1.6.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.24.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.HuggingFace.Downloader",
+            "version": "[1.6.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.24.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.HuggingFace.Downloader",
+            "version": "[1.6.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.ML.OnnxRuntime",
+            "version": "[1.24.2, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.VibeVoiceTTS",
       "retired": false,
       "deprecated": false,
@@ -2329,7 +2329,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:33:45.197+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -2399,7 +2399,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:29.49+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -2476,7 +2476,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:15:59.517+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 13,
         "dependencies": [
@@ -2569,7 +2569,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:17.61+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 12,
         "dependencies": [
@@ -2655,8 +2655,79 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:17.013+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": null
+    },
+    {
+      "packageId": "ElBruno.MarkItDotNet.Whisper",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 3158,
+      "description": "Local audio transcription for ElBruno.MarkItDotNet using OpenAI Whisper via ONNX Runtime. Converts audio files to Markdown transcripts offline.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "converter",
+        "whisper",
+        "audio",
+        "transcription",
+        "speech-to-text",
+        "onnx",
+        "offline",
+        "markitdown"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:34.35+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 8,
+        "dependencies": [
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Whisper",
+            "version": "[0.10.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
     },
     {
       "packageId": "ElBruno.LocalEmbeddings.Npu.Qualcomm",
@@ -2684,7 +2755,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:31.463+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 14,
         "dependencies": [
@@ -2764,77 +2835,6 @@
       }
     },
     {
-      "packageId": "ElBruno.MarkItDotNet.Whisper",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 3158,
-      "description": "Local audio transcription for ElBruno.MarkItDotNet using OpenAI Whisper via ONNX Runtime. Converts audio files to Markdown transcripts offline.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
-      "tags": [
-        "markdown",
-        "converter",
-        "whisper",
-        "audio",
-        "transcription",
-        "speech-to-text",
-        "onnx",
-        "offline",
-        "markitdown"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-19T22:47:34.35+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 8,
-        "dependencies": [
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Whisper",
-            "version": "[0.10.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.Npu.Intel",
       "retired": false,
       "deprecated": false,
@@ -2860,7 +2860,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:31.14+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 25,
         "dependencies": [
@@ -3019,7 +3019,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:30.833+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 14,
         "dependencies": [
@@ -3117,7 +3117,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:20.513+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -3200,7 +3200,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:18.05+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 15,
         "dependencies": [
@@ -3302,7 +3302,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:05.567+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 12,
         "dependencies": [
@@ -3390,7 +3390,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:27.233+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 5,
         "dependencies": [
@@ -3447,7 +3447,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:28.483+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": null
     },
     {
@@ -3470,7 +3470,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:27.597+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -3487,6 +3487,46 @@
           {
             "id": "ElBruno.MarkItDotNet.CoreModel",
             "version": "[0.9.5, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.AI.Decisions",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.12.0",
+      "totalDownloads": 1984,
+      "description": "Provider-neutral .NET 10 and .NET 11 abstractions for AI decision models: Choice, Score, and Assess with probabilities and provider confidence. Providers: Microsoft-Decision-1 on Foundry, Ollama, and Jev.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "classification",
+        "routing",
+        "foundry",
+        "ollama",
+        "dotnet",
+        "microsoft-extensions-ai"
+      ],
+      "listed": true,
+      "publishedDate": "2026-12-13T13:44:16.197+00:00",
+      "releasesLast30Days": 4,
+      "dependencies": {
+        "directCount": 2,
+        "dependencies": [
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.1.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.1.0, )",
             "isLatest": true
           }
         ],
@@ -3513,7 +3553,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:32.823+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 5,
         "dependencies": [
@@ -3568,7 +3608,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:04:26.92+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": null
     },
     {
@@ -3594,7 +3634,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:46.93+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 5,
         "dependencies": [
@@ -3648,7 +3688,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T14:42:21.203+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": null
     },
     {
@@ -3718,7 +3758,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T04:42:15.4+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 4,
         "dependencies": [
@@ -3748,46 +3788,6 @@
       }
     },
     {
-      "packageId": "ElBruno.AI.Decisions",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.12.0",
-      "totalDownloads": 1984,
-      "description": "Provider-neutral .NET 10 and .NET 11 abstractions for AI decision models: Choice, Score, and Assess with probabilities and provider confidence. Providers: Microsoft-Decision-1 on Foundry, Ollama, and Jev.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "classification",
-        "routing",
-        "foundry",
-        "ollama",
-        "dotnet",
-        "microsoft-extensions-ai"
-      ],
-      "listed": true,
-      "publishedDate": "2026-12-13T13:44:16.197+00:00",
-      "releasesLast30Days": 4,
-      "dependencies": {
-        "directCount": 2,
-        "dependencies": [
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.1.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.1.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.DocumentIntelligence",
       "retired": false,
       "deprecated": false,
@@ -3807,7 +3807,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:30.393+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -3892,7 +3892,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:26.817+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 17,
         "dependencies": [
@@ -4007,7 +4007,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:33.97+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -4090,7 +4090,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:33.617+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -4181,7 +4181,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:06.457+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -4225,7 +4225,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:32.023+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -4294,7 +4294,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:28.69+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 15,
         "dependencies": [
@@ -4400,7 +4400,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:31.74+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 20,
         "dependencies": [
@@ -4622,7 +4622,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:49.83+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 12,
         "dependencies": [
@@ -4692,157 +4692,6 @@
       }
     },
     {
-      "packageId": "ElBruno.Realtime.Whisper",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.12.1",
-      "totalDownloads": 1572,
-      "description": "Whisper-based ISpeechToTextClient implementation for ElBruno.Realtime. Provides local speech-to-text using Whisper.net with automatic GGML model download. Supports tiny.en (fast) and base.en (accurate) models.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
-      "tags": [
-        "whisper",
-        "speech-to-text",
-        "stt",
-        "onnx",
-        "ai",
-        "local",
-        "realtime"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-18T05:40:48.363+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 14,
-        "dependencies": [
-          {
-            "id": "ElBruno.Realtime",
-            "version": "[0.12.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[9.0.23, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net.AllRuntimes",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Realtime",
-            "version": "[0.12.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net.AllRuntimes",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Realtime",
-            "version": "[0.12.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.AI.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[9.0.23, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Whisper.net.AllRuntimes",
-            "version": "[1.9.1, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.MarkItDotNet.Evals",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 1440,
-      "description": "Evaluation helpers for conversion quality, completeness, and markdown readiness in ElBruno.MarkItDotNet pipelines.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
-      "tags": [
-        "markdown",
-        "evals",
-        "evaluation",
-        "quality",
-        "ingestion"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-19T22:47:30.79+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.MarkItDotNet",
-            "version": "[0.9.5, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.AI.Decisions.Jev",
       "retired": false,
       "deprecated": false,
@@ -4902,115 +4751,6 @@
       }
     },
     {
-      "packageId": "ElBruno.QwenTTS.BlazorComponents",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "1.11.0",
-      "totalDownloads": 1542,
-      "description": "Reusable Blazor components for ElBruno.QwenTTS text-to-speech and voice cloning UIs.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
-      "tags": [
-        "blazor",
-        "components",
-        "tts",
-        "qwen",
-        "voice-cloning",
-        "onnx",
-        "ui"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-14T15:10:03.757+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AspNetCore.Components.Web",
-            "version": "[8.0.28, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.QwenTTS",
-            "version": "[1.11.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AspNetCore.Components.Web",
-            "version": "[8.0.28, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.5, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "MemPalace.Search",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.15.2",
-      "totalDownloads": 1315,
-      "description": "Semantic and hybrid search for MemPalace.NET with vector similarity, keyword boosting, and optional reranking.",
-      "authors": "Bruno Capuano",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
-      "tags": [
-        "ai",
-        "agents",
-        "memory",
-        "rag",
-        "mcp",
-        "dotnet",
-        "embeddings",
-        "palace"
-      ],
-      "listed": true,
-      "publishedDate": "2026-05-08T21:55:12.457+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": {
-        "directCount": 5,
-        "dependencies": [
-          {
-            "id": "MemPalace.Ai",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "MemPalace.Core",
-            "version": "[0.15.2, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.BM25",
-            "version": "[0.5.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.Reranking",
-            "version": "[0.5.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.7, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.LocalEmbeddings.EmbeddingGemma",
       "retired": false,
       "deprecated": false,
@@ -5031,7 +4771,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:29.177+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 21,
         "dependencies": [
@@ -5146,6 +4886,266 @@
       }
     },
     {
+      "packageId": "ElBruno.Realtime.Whisper",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.12.1",
+      "totalDownloads": 1572,
+      "description": "Whisper-based ISpeechToTextClient implementation for ElBruno.Realtime. Provides local speech-to-text using Whisper.net with automatic GGML model download. Supports tiny.en (fast) and base.en (accurate) models.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.Realtime",
+      "tags": [
+        "whisper",
+        "speech-to-text",
+        "stt",
+        "onnx",
+        "ai",
+        "local",
+        "realtime"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-18T05:40:48.363+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 14,
+        "dependencies": [
+          {
+            "id": "ElBruno.Realtime",
+            "version": "[0.12.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[9.0.23, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net.AllRuntimes",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Realtime",
+            "version": "[0.12.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net.AllRuntimes",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Realtime",
+            "version": "[0.12.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.AI.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[9.0.23, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Whisper.net.AllRuntimes",
+            "version": "[1.9.1, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.MarkItDotNet.Evals",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 1440,
+      "description": "Evaluation helpers for conversion quality, completeness, and markdown readiness in ElBruno.MarkItDotNet pipelines.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "evals",
+        "evaluation",
+        "quality",
+        "ingestion"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:30.79+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.MarkItDotNet",
+            "version": "[0.9.5, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.QwenTTS.BlazorComponents",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "1.11.0",
+      "totalDownloads": 1542,
+      "description": "Reusable Blazor components for ElBruno.QwenTTS text-to-speech and voice cloning UIs.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.QwenTTS",
+      "tags": [
+        "blazor",
+        "components",
+        "tts",
+        "qwen",
+        "voice-cloning",
+        "onnx",
+        "ui"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-14T15:10:03.757+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AspNetCore.Components.Web",
+            "version": "[8.0.28, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.QwenTTS",
+            "version": "[1.11.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AspNetCore.Components.Web",
+            "version": "[8.0.28, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.5, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "MemPalace.Search",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.15.2",
+      "totalDownloads": 1315,
+      "description": "Semantic and hybrid search for MemPalace.NET with vector similarity, keyword boosting, and optional reranking.",
+      "authors": "Bruno Capuano",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MempalaceNet",
+      "tags": [
+        "ai",
+        "agents",
+        "memory",
+        "rag",
+        "mcp",
+        "dotnet",
+        "embeddings",
+        "palace"
+      ],
+      "listed": true,
+      "publishedDate": "2026-05-08T21:55:12.457+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": {
+        "directCount": 5,
+        "dependencies": [
+          {
+            "id": "MemPalace.Ai",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "MemPalace.Core",
+            "version": "[0.15.2, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.BM25",
+            "version": "[0.5.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.Reranking",
+            "version": "[0.5.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.7, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.Hermes.Core",
       "retired": false,
       "deprecated": false,
@@ -5233,7 +5233,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T21:11:48.543+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 2,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -5273,6 +5273,57 @@
       }
     },
     {
+      "packageId": "ElBruno.AI.Decisions.Ollama",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.12.0",
+      "totalDownloads": 1229,
+      "description": "Local System One decision models for ElBruno.AI.Decisions through Ollama v0.35.0 or later: native Choice, Score, and Assess probabilities. Confidence is not calibrated correctness. Tentative early access.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "ollama",
+        "local",
+        "offline",
+        "classification",
+        "routing",
+        "dotnet",
+        "tentative"
+      ],
+      "listed": true,
+      "publishedDate": "2026-12-13T13:44:18.833+00:00",
+      "releasesLast30Days": 4,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.ModelContextProtocol.MCPToolRouter",
       "retired": false,
       "deprecated": false,
@@ -5294,7 +5345,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T17:09:05.7+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 2,
       "dependencies": {
         "directCount": 18,
         "dependencies": [
@@ -5415,7 +5466,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T04:42:15.723+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -5495,7 +5546,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:53:42.777+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -5581,7 +5632,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:36:28.94+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -5692,57 +5743,6 @@
       }
     },
     {
-      "packageId": "ElBruno.AI.Decisions.Ollama",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.12.0",
-      "totalDownloads": 1229,
-      "description": "Local System One decision models for ElBruno.AI.Decisions through Ollama v0.35.0 or later: native Choice, Score, and Assess probabilities. Confidence is not calibrated correctness. Tentative early access.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "ollama",
-        "local",
-        "offline",
-        "classification",
-        "routing",
-        "dotnet",
-        "tentative"
-      ],
-      "listed": true,
-      "publishedDate": "2026-12-13T13:44:18.833+00:00",
-      "releasesLast30Days": 4,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.MarkItDotNet.Security",
       "retired": false,
       "deprecated": false,
@@ -5761,7 +5761,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:33.247+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -6043,53 +6043,6 @@
       }
     },
     {
-      "packageId": "ElBruno.MarkItDotNet.Connectors",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.9.5",
-      "totalDownloads": 1062,
-      "description": "Source connector abstractions and filesystem connector for ElBruno.MarkItDotNet ingestion pipelines.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
-      "tags": [
-        "markdown",
-        "connectors",
-        "ingestion",
-        "filesystem",
-        "document-source"
-      ],
-      "listed": true,
-      "publishedDate": "2026-11-19T22:47:28.87+00:00",
-      "releasesLast30Days": 2,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Logging.Abstractions",
-            "version": "[11.0.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Logging.Abstractions",
-            "version": "[10.0.15, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
       "packageId": "ElBruno.Text2Image.BlazorComponents",
       "retired": false,
       "deprecated": false,
@@ -6107,7 +6060,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:01:47.333+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -6148,6 +6101,53 @@
           },
           {
             "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.MarkItDotNet.Connectors",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.9.5",
+      "totalDownloads": 1062,
+      "description": "Source connector abstractions and filesystem connector for ElBruno.MarkItDotNet ingestion pipelines.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.MarkItDotNet",
+      "tags": [
+        "markdown",
+        "connectors",
+        "ingestion",
+        "filesystem",
+        "document-source"
+      ],
+      "listed": true,
+      "publishedDate": "2026-11-19T22:47:28.87+00:00",
+      "releasesLast30Days": 1,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "[11.0.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "[10.0.15, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Logging.Abstractions",
             "version": "[10.0.15, )",
             "isLatest": true
           }
@@ -6236,7 +6236,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:19.007+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 11,
         "dependencies": [
@@ -6318,7 +6318,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:20.05+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 5,
         "dependencies": [
@@ -6374,7 +6374,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:22:35.08+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -6416,7 +6416,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T02:54:19.507+00:00",
-      "releasesLast30Days": 3,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 14,
         "dependencies": [
@@ -6535,7 +6535,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:29.24+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 13,
         "dependencies": [
@@ -6630,7 +6630,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:51.303+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -6828,7 +6828,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:54.19+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -6932,7 +6932,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:52.773+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -7002,7 +7002,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:22:33.753+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": null
     },
     {
@@ -7062,7 +7062,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:22:34.693+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -7110,7 +7110,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T01:53:43.117+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 4,
         "dependencies": [
@@ -7198,7 +7198,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:26:08.637+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": null
     },
     {
@@ -7257,7 +7257,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:26:08.993+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -7368,7 +7368,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:22:35.56+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -7410,7 +7410,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-19T22:47:31.617+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 6,
         "dependencies": [
@@ -7468,7 +7468,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-14T15:22:34.27+00:00",
-      "releasesLast30Days": 1,
+      "releasesLast30Days": 0,
       "dependencies": {
         "directCount": 9,
         "dependencies": [
@@ -7546,6 +7546,55 @@
       "dependencies": null
     },
     {
+      "packageId": "ElBruno.AI.Decisions.Foundry.Local",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.12.0",
+      "totalDownloads": 325,
+      "description": "Provider-neutral typed decisions using cached decision models through the Microsoft Foundry Local SDK.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "foundry",
+        "local",
+        "kev",
+        "classification",
+        "dotnet"
+      ],
+      "listed": true,
+      "publishedDate": "2026-12-13T13:44:18.177+00:00",
+      "releasesLast30Days": 4,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AI.Foundry.Local",
+            "version": "[2.4.1, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.AI.Foundry.Local",
+            "version": "[2.4.1, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
       "packageId": "ElBruno.AotMapper",
       "retired": false,
       "deprecated": false,
@@ -7588,7 +7637,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T00:16:00.767+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 3,
         "dependencies": [
@@ -7605,6 +7654,55 @@
           {
             "id": "ElBruno.Whisper",
             "version": "[0.10.1, )",
+            "isLatest": true
+          }
+        ],
+        "outdatedCount": 0,
+        "freshnessPercent": 100
+      }
+    },
+    {
+      "packageId": "ElBruno.AI.Decisions.Llama",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.12.0",
+      "totalDownloads": 167,
+      "description": "Local Llama App System One decision models for text, images and audio. Confidence is not calibrated correctness.",
+      "authors": "Bruno Capuano (ElBruno)",
+      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
+      "tags": [
+        "ai",
+        "decision",
+        "llama",
+        "local",
+        "multimodal",
+        "classification",
+        "dotnet"
+      ],
+      "listed": true,
+      "publishedDate": "2026-12-13T13:44:15.48+00:00",
+      "releasesLast30Days": 3,
+      "dependencies": {
+        "directCount": 4,
+        "dependencies": [
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
+            "isLatest": true
+          },
+          {
+            "id": "ElBruno.AI.Decisions",
+            "version": "[0.12.0, )",
+            "isLatest": true
+          },
+          {
+            "id": "Microsoft.Extensions.Http",
+            "version": "[10.0.12, )",
             "isLatest": true
           }
         ],
@@ -7697,29 +7795,6 @@
       }
     },
     {
-      "packageId": "elbruno.Extensions.AI.Skills.Cli",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.1.0",
-      "totalDownloads": 335,
-      "description": "CLI tool for validating skills and generating prompt XML.",
-      "authors": "elbruno",
-      "projectUrl": "https://github.com/elbruno/elbruno-agentskills",
-      "tags": [
-        "agent-skills",
-        "ai",
-        "llm",
-        "anthropic",
-        "dotnet",
-        "microsoft-extensions-ai",
-        "mcp"
-      ],
-      "listed": true,
-      "publishedDate": "2026-02-06T21:09:15.113+00:00",
-      "releasesLast30Days": 0,
-      "dependencies": null
-    },
-    {
       "packageId": "ElBruno.AI.Jev",
       "retired": false,
       "deprecated": true,
@@ -7761,6 +7836,29 @@
       }
     },
     {
+      "packageId": "elbruno.Extensions.AI.Skills.Cli",
+      "retired": false,
+      "deprecated": false,
+      "latestVersion": "0.1.0",
+      "totalDownloads": 335,
+      "description": "CLI tool for validating skills and generating prompt XML.",
+      "authors": "elbruno",
+      "projectUrl": "https://github.com/elbruno/elbruno-agentskills",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "llm",
+        "anthropic",
+        "dotnet",
+        "microsoft-extensions-ai",
+        "mcp"
+      ],
+      "listed": true,
+      "publishedDate": "2026-02-06T21:09:15.113+00:00",
+      "releasesLast30Days": 0,
+      "dependencies": null
+    },
+    {
       "packageId": "ElBruno.AotMapper.AspNetCore",
       "retired": false,
       "deprecated": false,
@@ -7800,55 +7898,6 @@
           {
             "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
             "version": "[8.0.0, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.AI.Decisions.Foundry.Local",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.12.0",
-      "totalDownloads": 325,
-      "description": "Provider-neutral typed decisions using cached decision models through the Microsoft Foundry Local SDK.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "foundry",
-        "local",
-        "kev",
-        "classification",
-        "dotnet"
-      ],
-      "listed": true,
-      "publishedDate": "2026-12-13T13:44:18.177+00:00",
-      "releasesLast30Days": 4,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AI.Foundry.Local",
-            "version": "[2.4.1, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.AI.Foundry.Local",
-            "version": "[2.4.1, )",
             "isLatest": true
           }
         ],
@@ -7914,7 +7963,7 @@
       ],
       "listed": true,
       "publishedDate": "2026-11-18T05:40:55.643+00:00",
-      "releasesLast30Days": 2,
+      "releasesLast30Days": 1,
       "dependencies": {
         "directCount": 8,
         "dependencies": [
@@ -7956,55 +8005,6 @@
           {
             "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
             "version": "[9.0.23, )",
-            "isLatest": true
-          }
-        ],
-        "outdatedCount": 0,
-        "freshnessPercent": 100
-      }
-    },
-    {
-      "packageId": "ElBruno.AI.Decisions.Llama",
-      "retired": false,
-      "deprecated": false,
-      "latestVersion": "0.12.0",
-      "totalDownloads": 167,
-      "description": "Local Llama App System One decision models for text, images and audio. Confidence is not calibrated correctness.",
-      "authors": "Bruno Capuano (ElBruno)",
-      "projectUrl": "https://github.com/elbruno/ElBruno.AI.Decisions",
-      "tags": [
-        "ai",
-        "decision",
-        "llama",
-        "local",
-        "multimodal",
-        "classification",
-        "dotnet"
-      ],
-      "listed": true,
-      "publishedDate": "2026-12-13T13:44:15.48+00:00",
-      "releasesLast30Days": 3,
-      "dependencies": {
-        "directCount": 4,
-        "dependencies": [
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
-            "isLatest": true
-          },
-          {
-            "id": "ElBruno.AI.Decisions",
-            "version": "[0.12.0, )",
-            "isLatest": true
-          },
-          {
-            "id": "Microsoft.Extensions.Http",
-            "version": "[10.0.12, )",
             "isLatest": true
           }
         ],
