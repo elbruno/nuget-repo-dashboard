@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:36:11.8933022+00:00",
+  "generatedAt": "2026-12-16T04:19:09.0008634+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -3461,13 +3461,13 @@
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
       "stars": 3308,
-      "forks": 2317,
-      "openIssues": 2,
+      "forks": 2319,
+      "openIssues": 3,
       "openPullRequests": 2,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-12-14T03:45:10+00:00",
+      "lastPush": "2026-12-15T20:28:24+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 48,
@@ -3480,15 +3480,30 @@
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
       "updatedAt": "2026-12-15T05:56:52+00:00",
-      "size": 209826,
+      "size": 209840,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2317,
+      "networkCount": 2319,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
-      "recentIssues": [],
+      "recentIssues": [
+        {
+          "number": 582,
+          "title": "Lesson 4 samples use AgentThread, which was renamed to AgentSession",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/issues/582",
+          "createdAt": "2026-12-15T13:15:40+00:00",
+          "updatedAt": "2026-12-15T13:16:08+00:00",
+          "userLogin": "daniilfars",
+          "labels": [
+            "needs-review"
+          ],
+          "commentsCount": 1,
+          "state": null,
+          "closedAt": null
+        }
+      ],
       "recentClosedIssues": [
         {
           "number": 578,
@@ -3583,6 +3598,26 @@
         }
       ],
       "recentMergedPullRequests": [
+        {
+          "number": 583,
+          "title": "fix: restrict provider endpoints and Foundry role cleanup",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/583",
+          "createdAt": "2026-12-15T20:23:01+00:00",
+          "updatedAt": "2026-12-15T20:28:24+00:00",
+          "mergedAt": "2026-12-15T20:28:24+00:00",
+          "closedAt": "2026-12-15T20:28:24+00:00",
+          "userLogin": "elbruno",
+          "labels": [],
+          "isDraft": false,
+          "state": "closed",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "fix-provider-endpoint-safety",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
         {
           "number": 579,
           "title": "test: Start Chroma with Testcontainers.Chroma in the RAGSimple-05MEAIVectorsChroma test",
@@ -3690,25 +3725,25 @@
           "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 5,
+      "mergedPullRequestsCount": 6,
       "isStub": false,
       "stubReason": null,
       "isWatchList": true,
       "watchPurpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "watchDateAdded": "2026-08-19",
       "maintainability": {
-        "totalScore": 78,
+        "totalScore": 80,
         "availablePoints": 60,
         "status": "good",
         "label": "Good",
         "emoji": "\uD83D\uDFE2",
         "activity": {
-          "score": 8,
+          "score": 9,
           "maxScore": 20,
           "available": true,
-          "value": 8,
-          "displayValue": "8 commits",
-          "summary": "8 commits in the last 30 days."
+          "value": 9,
+          "displayValue": "9 commits",
+          "summary": "9 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 19,
@@ -3798,7 +3833,7 @@
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
       "stars": 3308,
-      "lastUpdate": "2026-12-14T03:45:10+00:00",
+      "lastUpdate": "2026-12-15T20:28:24+00:00",
       "isStub": false,
       "stubReason": null
     }
