@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:19:09.0008634+00:00",
+  "generatedAt": "2026-12-16T19:28:02.9055271+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -3259,7 +3259,7 @@
       "owner": "elbruno",
       "name": "openclawnet",
       "fullName": "elbruno/openclawnet",
-      "stars": 66,
+      "stars": 67,
       "forks": 24,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -3288,7 +3288,7 @@
         "tutorial"
       ],
       "createdAt": "2026-04-12T17:17:04+00:00",
-      "updatedAt": "2026-10-01T22:38:20+00:00",
+      "updatedAt": "2026-12-16T19:24:04+00:00",
       "size": 58541,
       "defaultBranch": "main",
       "homepage": null,
@@ -3461,7 +3461,7 @@
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
       "stars": 3308,
-      "forks": 2319,
+      "forks": 2323,
       "openIssues": 3,
       "openPullRequests": 2,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
@@ -3479,13 +3479,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-15T05:56:52+00:00",
+      "updatedAt": "2026-12-16T19:26:51+00:00",
       "size": 209840,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2319,
+      "networkCount": 2323,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [
@@ -3790,7 +3790,7 @@
       "description": "Open Claw .NET project",
       "purpose": "Reference architecture and AI-assisted workflow patterns",
       "dateAdded": "2025-04-02",
-      "stars": 66,
+      "stars": 67,
       "lastUpdate": "2026-09-28T18:07:08+00:00",
       "isStub": false,
       "stubReason": null
