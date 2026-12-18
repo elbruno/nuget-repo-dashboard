@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:49:05.6034477+00:00",
+  "generatedAt": "2026-12-18T15:46:10.6819853+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -167,67 +167,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 29,
-          "title": "Prepare release 1.6.3",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader/pull/29",
-          "createdAt": "2026-11-17T23:54:39+00:00",
-          "updatedAt": "2026-11-17T23:57:27+00:00",
-          "mergedAt": "2026-11-17T23:57:27+00:00",
-          "closedAt": "2026-11-17T23:57:27+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-huggingface-dependency-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
-          "number": 28,
-          "title": "Upgrade downloader dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.HuggingFace.Downloader/pull/28",
-          "createdAt": "2026-11-17T23:42:07+00:00",
-          "updatedAt": "2026-11-17T23:45:42+00:00",
-          "mergedAt": "2026-11-17T23:45:41+00:00",
-          "closedAt": "2026-11-17T23:45:42+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-huggingface-dependency-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 2,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 53,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 2,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 commits",
-          "summary": "2 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -238,12 +197,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 2 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -311,47 +270,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 68,
-          "title": "Upgrade dependencies for 1.6.9",
-          "htmlUrl": "https://github.com/elbruno/elbruno.localembeddings/pull/68",
-          "createdAt": "2026-11-18T00:28:57+00:00",
-          "updatedAt": "2026-11-18T00:29:44+00:00",
-          "mergedAt": "2026-11-18T00:29:43+00:00",
-          "closedAt": "2026-11-18T00:29:44+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-upgrade-local-embeddings-deps",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 70,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 2,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 commits",
-          "summary": "2 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -362,12 +300,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 20,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 13,
-          "displayValue": "13 releases",
-          "summary": "13 package releases in the last 30 days across 13 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 13 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -431,47 +369,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 87,
-          "title": "Upgrade dependencies and remediate advisories",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.QwenTTS/pull/87",
-          "createdAt": "2026-11-18T01:14:55+00:00",
-          "updatedAt": "2026-11-18T01:20:59+00:00",
-          "mergedAt": "2026-11-18T01:20:59+00:00",
-          "closedAt": "2026-11-18T01:20:59+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-dotnet-11-qwentts",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 63,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 3,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 3,
-          "displayValue": "3 commits",
-          "summary": "3 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -482,12 +399,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 15,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 3,
-          "displayValue": "3 releases",
-          "summary": "3 package releases in the last 30 days across 3 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 3 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -556,47 +473,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 46,
-          "title": "Upgrade ONNX Runtime and related dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.Text2Image/pull/46",
-          "createdAt": "2026-11-18T00:51:37+00:00",
-          "updatedAt": "2026-11-18T00:59:30+00:00",
-          "mergedAt": "2026-11-18T00:59:30+00:00",
-          "closedAt": "2026-11-18T00:59:30+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-upgrade-text2image-dependencies",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 72,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 3,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 3,
-          "displayValue": "3 commits",
-          "summary": "3 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -607,12 +503,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 20,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 7,
-          "displayValue": "7 releases",
-          "summary": "7 package releases in the last 30 days across 7 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 7 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -677,67 +573,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 63,
-          "title": "chore: prepare LocalLLMs 0.24.3 release",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.LocalLLMs/pull/63",
-          "createdAt": "2026-11-18T04:04:34+00:00",
-          "updatedAt": "2026-11-18T04:23:27+00:00",
-          "mergedAt": "2026-11-18T04:23:27+00:00",
-          "closedAt": "2026-11-18T04:23:27+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-localllms-v0-24-3-release-prep",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
-          "number": 62,
-          "title": "chore: update compatible dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.LocalLLMs/pull/62",
-          "createdAt": "2026-11-18T03:37:45+00:00",
-          "updatedAt": "2026-11-18T03:56:59+00:00",
-          "mergedAt": "2026-11-18T03:56:59+00:00",
-          "closedAt": "2026-11-18T03:56:59+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-local-llms-dependency-updates",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 2,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 72,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 3,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 3,
-          "displayValue": "3 commits",
-          "summary": "3 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -748,12 +603,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 20,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 5,
-          "displayValue": "5 releases",
-          "summary": "5 package releases in the last 30 days across 5 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 5 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -853,47 +708,26 @@
           "commentsCount": 0
         }
       ],
-      "recentMergedPullRequests": [
-        {
-          "number": 125,
-          "title": "Prepare 1.6.4 dependency maintenance",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.Speech/pull/125",
-          "createdAt": "2026-11-18T01:59:52+00:00",
-          "updatedAt": "2026-11-18T02:42:13+00:00",
-          "mergedAt": "2026-11-18T02:42:12+00:00",
-          "closedAt": "2026-11-18T02:42:12+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-speech-dependency-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": true,
       "watchPurpose": "Core speech pipeline that depends on ElBruno.Whisper, ElBruno.VibeVoiceTTS, ElBruno.QwenTTS, and ElBruno.LocalLLMs. Monitor for integration requirements and API contracts.",
       "watchDateAdded": "2026-07-03",
       "maintainability": {
-        "totalScore": 68,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 1,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 1,
-          "displayValue": "1 commit",
-          "summary": "1 commit in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -904,12 +738,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 20,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 12,
-          "displayValue": "12 releases",
-          "summary": "12 package releases in the last 30 days across 12 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 12 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -1029,8 +863,8 @@
       "owner": "elbruno",
       "name": "graphify-dotnet",
       "fullName": "elbruno/graphify-dotnet",
-      "stars": 99,
-      "forks": 18,
+      "stars": 100,
+      "forks": 19,
       "openIssues": 0,
       "openPullRequests": 0,
       "description": "A .NET 10 port of graphify - AI knowledge graph builder for codebases using GitHub Copilot SDK and Microsoft.Extensions.AI",
@@ -1057,13 +891,13 @@
         "vis-js"
       ],
       "createdAt": "2026-04-06T20:06:04+00:00",
-      "updatedAt": "2026-11-09T17:11:05+00:00",
+      "updatedAt": "2026-12-17T17:05:01+00:00",
       "size": 6656,
       "defaultBranch": "main",
       "homepage": null,
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 18,
+      "networkCount": 19,
       "visibility": "public",
       "htmlUrl": "https://github.com/elbruno/graphify-dotnet",
       "recentIssues": [],
@@ -1310,47 +1144,27 @@
           "headBranch": "feature/idecisionclient",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 8,
-          "title": "Upgrade Decisions dependencies and add Foundry Local provider",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.AI.Decisions/pull/8",
-          "createdAt": "2026-11-17T23:16:25+00:00",
-          "updatedAt": "2026-11-17T23:27:11+00:00",
-          "mergedAt": "2026-11-17T23:27:11+00:00",
-          "closedAt": "2026-11-17T23:27:11+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-decisions-package-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 3,
+      "mergedPullRequestsCount": 2,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 95,
+        "totalScore": 93,
         "availablePoints": 80,
         "status": "good",
         "label": "Good",
         "emoji": "\uD83D\uDFE2",
         "activity": {
-          "score": 20,
+          "score": 18,
           "maxScore": 20,
           "available": true,
-          "value": 21,
-          "displayValue": "21 commits",
-          "summary": "21 commits in the last 30 days."
+          "value": 18,
+          "displayValue": "18 commits",
+          "summary": "18 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 16,
@@ -1435,47 +1249,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 39,
-          "title": "Upgrade VibeVoiceTTS dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.VibeVoiceTTS/pull/39",
-          "createdAt": "2026-11-18T01:32:11+00:00",
-          "updatedAt": "2026-11-18T01:32:37+00:00",
-          "mergedAt": "2026-11-18T01:32:37+00:00",
-          "closedAt": "2026-11-18T01:32:37+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-net-11-package-upgrade",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 45,
+        "totalScore": 33,
         "availablePoints": 60,
         "status": "needs-attention",
         "label": "Needs attention",
         "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 2,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 commits",
-          "summary": "2 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -1486,12 +1279,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 5,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 1,
-          "displayValue": "1 release",
-          "summary": "1 package release in the last 30 days across 1 package."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 1 package."
         },
         "testCoverage": {
           "score": 0,
@@ -1556,47 +1349,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 28,
-          "title": "Upgrade dependencies with .NET compatibility preserved",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.Whisper/pull/28",
-          "createdAt": "2026-11-18T00:09:53+00:00",
-          "updatedAt": "2026-11-18T00:13:43+00:00",
-          "mergedAt": "2026-11-18T00:13:42+00:00",
-          "closedAt": "2026-11-18T00:13:42+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-add-dotnet-11-support",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 55,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 3,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 3,
-          "displayValue": "3 commits",
-          "summary": "3 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -1607,131 +1379,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
-          "maxScore": 20,
-          "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 2 packages."
-        },
-        "testCoverage": {
           "score": 0,
-          "maxScore": 0,
-          "available": false,
-          "value": null,
-          "displayValue": null,
-          "summary": "Coverage percentage not found in README."
-        },
-        "documentation": {
-          "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 20,
-          "displayValue": "Complete",
-          "summary": "README present, docs/ present."
-        }
-      }
-    },
-    {
-      "owner": "elbruno",
-      "name": "ElBruno.Realtime",
-      "fullName": "elbruno/ElBruno.Realtime",
-      "stars": 25,
-      "forks": 2,
-      "openIssues": 0,
-      "openPullRequests": 0,
-      "description": "Pluggable real-time audio conversation framework for .NET. Local VAD, STT, TTS, and LLM",
-      "language": "C#",
-      "license": "MIT",
-      "lastPush": "2026-11-18T05:38:44+00:00",
-      "archived": false,
-      "retired": false,
-      "watchersCount": 0,
-      "topics": [
-        "aspire",
-        "blazor",
-        "csharp",
-        "dotnet",
-        "microsoft-extensions-ai",
-        "nuget",
-        "onnx",
-        "realtime-audio",
-        "speech-to-text",
-        "text-to-speech",
-        "voice-activity-detection",
-        "whisper"
-      ],
-      "createdAt": "2026-02-27T16:41:34+00:00",
-      "updatedAt": "2026-11-17T09:07:51+00:00",
-      "size": 69734,
-      "defaultBranch": "main",
-      "homepage": "https://www.nuget.org/packages/ElBruno.Realtime",
-      "hasWiki": true,
-      "hasPages": false,
-      "networkCount": 2,
-      "visibility": "public",
-      "htmlUrl": "https://github.com/elbruno/ElBruno.Realtime",
-      "recentIssues": [],
-      "recentClosedIssues": [],
-      "closedIssuesCount": 0,
-      "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 13,
-          "title": "Upgrade compatible realtime dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.Realtime/pull/13",
-          "createdAt": "2026-11-18T05:25:14+00:00",
-          "updatedAt": "2026-11-18T05:37:55+00:00",
-          "mergedAt": "2026-11-18T05:37:55+00:00",
-          "closedAt": "2026-11-18T05:37:55+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-realtime-dependency-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
-      "isStub": false,
-      "stubReason": null,
-      "isWatchList": false,
-      "watchPurpose": null,
-      "watchDateAdded": null,
-      "maintainability": {
-        "totalScore": 68,
-        "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
-        "activity": {
-          "score": 1,
-          "maxScore": 20,
-          "available": true,
-          "value": 1,
-          "displayValue": "1 commit",
-          "summary": "1 commit in the last 30 days."
-        },
-        "issueResolution": {
-          "score": 0,
-          "maxScore": 0,
-          "available": false,
-          "value": null,
-          "displayValue": null,
-          "summary": "No recent closed issues with close-time data."
-        },
-        "releaseFrequency": {
-          "score": 20,
-          "maxScore": 20,
-          "available": true,
-          "value": 7,
-          "displayValue": "7 releases",
-          "summary": "7 package releases in the last 30 days across 7 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -1802,6 +1455,104 @@
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": null
+    },
+    {
+      "owner": "elbruno",
+      "name": "ElBruno.Realtime",
+      "fullName": "elbruno/ElBruno.Realtime",
+      "stars": 25,
+      "forks": 2,
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "description": "Pluggable real-time audio conversation framework for .NET. Local VAD, STT, TTS, and LLM",
+      "language": "C#",
+      "license": "MIT",
+      "lastPush": "2026-11-18T05:38:44+00:00",
+      "archived": false,
+      "retired": false,
+      "watchersCount": 0,
+      "topics": [
+        "aspire",
+        "blazor",
+        "csharp",
+        "dotnet",
+        "microsoft-extensions-ai",
+        "nuget",
+        "onnx",
+        "realtime-audio",
+        "speech-to-text",
+        "text-to-speech",
+        "voice-activity-detection",
+        "whisper"
+      ],
+      "createdAt": "2026-02-27T16:41:34+00:00",
+      "updatedAt": "2026-11-17T09:07:51+00:00",
+      "size": 69734,
+      "defaultBranch": "main",
+      "homepage": "https://www.nuget.org/packages/ElBruno.Realtime",
+      "hasWiki": true,
+      "hasPages": false,
+      "networkCount": 2,
+      "visibility": "public",
+      "htmlUrl": "https://github.com/elbruno/ElBruno.Realtime",
+      "recentIssues": [],
+      "recentClosedIssues": [],
+      "closedIssuesCount": 0,
+      "recentPullRequests": [],
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
+      "isStub": false,
+      "stubReason": null,
+      "isWatchList": false,
+      "watchPurpose": null,
+      "watchDateAdded": null,
+      "maintainability": {
+        "totalScore": 33,
+        "availablePoints": 60,
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
+        "activity": {
+          "score": 0,
+          "maxScore": 20,
+          "available": true,
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
+        },
+        "issueResolution": {
+          "score": 0,
+          "maxScore": 0,
+          "available": false,
+          "value": null,
+          "displayValue": null,
+          "summary": "No recent closed issues with close-time data."
+        },
+        "releaseFrequency": {
+          "score": 0,
+          "maxScore": 20,
+          "available": true,
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 7 packages."
+        },
+        "testCoverage": {
+          "score": 0,
+          "maxScore": 0,
+          "available": false,
+          "value": null,
+          "displayValue": null,
+          "summary": "Coverage percentage not found in README."
+        },
+        "documentation": {
+          "score": 20,
+          "maxScore": 20,
+          "available": true,
+          "value": 20,
+          "displayValue": "Complete",
+          "summary": "README present, docs/ present."
+        }
+      }
     },
     {
       "owner": "elbruno",
@@ -2055,47 +1806,27 @@
           "headBranch": "elbruno-foundry-local-package-upgrade",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 3,
-          "title": "Add safe Foundry Local decision support for adapter 0.4.0",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.MAF.FoundryLocal/pull/3",
-          "createdAt": "2026-11-17T23:32:29+00:00",
-          "updatedAt": "2026-11-17T23:33:34+00:00",
-          "mergedAt": "2026-11-17T23:33:34+00:00",
-          "closedAt": "2026-11-17T23:33:34+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-foundry-local-package-upgrade",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 2,
+      "mergedPullRequestsCount": 1,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 62,
+        "totalScore": 50,
         "availablePoints": 60,
         "status": "fair",
         "label": "Fair",
         "emoji": "\uD83D\uDFE1",
         "activity": {
-          "score": 7,
+          "score": 5,
           "maxScore": 20,
           "available": true,
-          "value": 7,
-          "displayValue": "7 commits",
-          "summary": "7 commits in the last 30 days."
+          "value": 5,
+          "displayValue": "5 commits",
+          "summary": "5 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -2106,12 +1837,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
+          "score": 5,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 1 package."
+          "value": 1,
+          "displayValue": "1 release",
+          "summary": "1 package release in the last 30 days across 1 package."
         },
         "testCoverage": {
           "score": 0,
@@ -2194,47 +1925,27 @@
           "headBranch": "elbruno-mcp-dependency-updates",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 9,
-          "title": "Update .NET 10 and 11 AI dependencies",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.ModelContextProtocol/pull/9",
-          "createdAt": "2026-11-18T05:04:45+00:00",
-          "updatedAt": "2026-11-18T05:09:00+00:00",
-          "mergedAt": "2026-11-18T05:09:00+00:00",
-          "closedAt": "2026-11-18T05:09:00+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-mcp-dependency-updates",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 2,
+      "mergedPullRequestsCount": 1,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 53,
+        "totalScore": 43,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 2,
+          "score": 1,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 commits",
-          "summary": "2 commits in the last 30 days."
+          "value": 1,
+          "displayValue": "1 commit",
+          "summary": "1 commit in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -2245,12 +1956,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
+          "score": 5,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 1 package."
+          "value": 1,
+          "displayValue": "1 release",
+          "summary": "1 package release in the last 30 days across 1 package."
         },
         "testCoverage": {
           "score": 0,
@@ -2300,47 +2011,26 @@
       "recentClosedIssues": [],
       "closedIssuesCount": 0,
       "recentPullRequests": [],
-      "recentMergedPullRequests": [
-        {
-          "number": 9,
-          "title": "fix: remediate AngleSharp vulnerability for 1.1.1",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.PersonaPlex/pull/9",
-          "createdAt": "2026-11-18T01:49:52+00:00",
-          "updatedAt": "2026-11-18T01:51:29+00:00",
-          "mergedAt": "2026-11-18T01:51:29+00:00",
-          "closedAt": "2026-11-18T01:51:29+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-dependency-updates",
-          "baseBranch": "main",
-          "commentsCount": 0
-        }
-      ],
-      "mergedPullRequestsCount": 1,
+      "recentMergedPullRequests": [],
+      "mergedPullRequestsCount": 0,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 53,
+        "totalScore": 33,
         "availablePoints": 60,
-        "status": "fair",
-        "label": "Fair",
-        "emoji": "\uD83D\uDFE1",
+        "status": "needs-attention",
+        "label": "Needs attention",
+        "emoji": "\uD83D\uDD34",
         "activity": {
-          "score": 2,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 commits",
-          "summary": "2 commits in the last 30 days."
+          "value": 0,
+          "displayValue": "0 commits",
+          "summary": "0 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -2351,12 +2041,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
+          "score": 0,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 2 packages."
+          "value": 0,
+          "displayValue": "0 releases",
+          "summary": "0 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -3140,47 +2830,27 @@
           "headBranch": "feature/idecisionclient",
           "baseBranch": "main",
           "commentsCount": 0
-        },
-        {
-          "number": 8,
-          "title": "Upgrade Decisions dependencies and add Foundry Local provider",
-          "htmlUrl": "https://github.com/elbruno/ElBruno.AI.Decisions/pull/8",
-          "createdAt": "2026-11-17T23:16:25+00:00",
-          "updatedAt": "2026-11-17T23:27:11+00:00",
-          "mergedAt": "2026-11-17T23:27:11+00:00",
-          "closedAt": "2026-11-17T23:27:11+00:00",
-          "userLogin": "elbruno",
-          "labels": [],
-          "isDraft": false,
-          "state": "closed",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "elbruno-decisions-package-upgrades",
-          "baseBranch": "main",
-          "commentsCount": 0
         }
       ],
-      "mergedPullRequestsCount": 3,
+      "mergedPullRequestsCount": 2,
       "isStub": false,
       "stubReason": null,
       "isWatchList": false,
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 70,
+        "totalScore": 68,
         "availablePoints": 80,
         "status": "fair",
         "label": "Fair",
         "emoji": "\uD83D\uDFE1",
         "activity": {
-          "score": 20,
+          "score": 18,
           "maxScore": 20,
           "available": true,
-          "value": 21,
-          "displayValue": "21 commits",
-          "summary": "21 commits in the last 30 days."
+          "value": 18,
+          "displayValue": "18 commits",
+          "summary": "18 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 16,
@@ -3460,14 +3130,14 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3308,
+      "stars": 3316,
       "forks": 2324,
       "openIssues": 3,
       "openPullRequests": 2,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-12-15T20:28:24+00:00",
+      "lastPush": "2026-12-18T03:05:45+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 48,
@@ -3479,7 +3149,7 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-17T09:05:03+00:00",
+      "updatedAt": "2026-12-18T09:38:32+00:00",
       "size": 209840,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
@@ -3537,6 +3207,29 @@
       "closedIssuesCount": 2,
       "recentPullRequests": [
         {
+          "number": 584,
+          "title": "chore(deps): bump the github-actions group across 1 directory with 2 updates",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/584",
+          "createdAt": "2026-12-18T03:05:46+00:00",
+          "updatedAt": "2026-12-18T03:05:48+00:00",
+          "mergedAt": null,
+          "closedAt": null,
+          "userLogin": "dependabot[bot]",
+          "labels": [
+            "dependencies",
+            "github_actions"
+          ],
+          "isDraft": false,
+          "state": "open",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "dependabot/github_actions/github-actions-fdae3ffa09",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
+        {
           "number": 581,
           "title": "Bump the nuget group with 40 updates",
           "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/581",
@@ -3556,29 +3249,6 @@
           "changedFiles": 0,
           "reviewDecision": null,
           "headBranch": "dependabot/nuget/samples/CoreSamples/07-foundrylocal-agent-tools/main/nuget-8ed3ac2345",
-          "baseBranch": "main",
-          "commentsCount": 0
-        },
-        {
-          "number": 570,
-          "title": "chore(deps): bump actions/setup-dotnet from 6.0.0 to 6.1.0 in the github-actions group across 1 directory",
-          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/570",
-          "createdAt": "2026-11-27T03:06:15+00:00",
-          "updatedAt": "2026-12-11T03:06:09+00:00",
-          "mergedAt": null,
-          "closedAt": null,
-          "userLogin": "dependabot[bot]",
-          "labels": [
-            "dependencies",
-            "github_actions"
-          ],
-          "isDraft": false,
-          "state": "open",
-          "additions": 0,
-          "deletions": 0,
-          "changedFiles": 0,
-          "reviewDecision": null,
-          "headBranch": "dependabot/github_actions/github-actions-39799580c0",
           "baseBranch": "main",
           "commentsCount": 0
         }
@@ -3752,8 +3422,8 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3308,
-      "lastUpdate": "2026-12-15T20:28:24+00:00",
+      "stars": 3316,
+      "lastUpdate": "2026-12-18T03:05:45+00:00",
       "isStub": false,
       "stubReason": null
     }
