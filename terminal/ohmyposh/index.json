@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:16:05.9029921+00:00",
-  "totalRepos": 29,
+  "generatedAt": "2026-12-21T18:56:14.5285572+00:00",
+  "totalRepos": 30,
   "profiles": [
     {
       "repo": "elbruno/ElBruno.MarkItDotNet",
@@ -117,15 +117,15 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "elbruno/elbruno.OllamaSharp.Extensions",
-      "configFile": "elbruno-elbruno.OllamaSharp.Extensions.json",
-      "accentColor": "#ADA976",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "ElBruno/ElBruno.BM25",
       "configFile": "ElBruno-ElBruno.BM25.json",
       "accentColor": "#556C55",
+      "icon": "\uD83D\uDD37"
+    },
+    {
+      "repo": "elbruno/elbruno.OllamaSharp.Extensions",
+      "configFile": "elbruno-elbruno.OllamaSharp.Extensions.json",
+      "accentColor": "#ADA976",
       "icon": "\uD83D\uDD37"
     },
     {
@@ -156,6 +156,12 @@
       "repo": "elbruno/ElBruno.AI.Jev",
       "configFile": "elbruno-ElBruno.AI.Jev.json",
       "accentColor": "#8E54D1",
+      "icon": "\uD83D\uDD37"
+    },
+    {
+      "repo": "elbruno/ElBruno.MAF.Swarm",
+      "configFile": "elbruno-ElBruno.MAF.Swarm.json",
+      "accentColor": "#B555C4",
       "icon": "\uD83D\uDD37"
     },
     {
