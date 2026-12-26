@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:34:41.7205+00:00",
+  "generatedAt": "2026-12-26T15:41:36.5282459+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -1112,18 +1112,18 @@
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 89,
+        "totalScore": 81,
         "availablePoints": 80,
         "status": "good",
         "label": "Good",
         "emoji": "\uD83D\uDFE2",
         "activity": {
-          "score": 15,
+          "score": 9,
           "maxScore": 20,
           "available": true,
-          "value": 15,
-          "displayValue": "15 commits",
-          "summary": "15 commits in the last 30 days."
+          "value": 9,
+          "displayValue": "9 commits",
+          "summary": "9 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 16,
@@ -1137,9 +1137,9 @@
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 18,
-          "displayValue": "18 releases",
-          "summary": "18 package releases in the last 30 days across 6 packages."
+          "value": 12,
+          "displayValue": "12 releases",
+          "summary": "12 package releases in the last 30 days across 6 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -2775,18 +2775,18 @@
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 64,
+        "totalScore": 56,
         "availablePoints": 80,
         "status": "fair",
         "label": "Fair",
         "emoji": "\uD83D\uDFE1",
         "activity": {
-          "score": 15,
+          "score": 9,
           "maxScore": 20,
           "available": true,
-          "value": 15,
-          "displayValue": "15 commits",
-          "summary": "15 commits in the last 30 days."
+          "value": 9,
+          "displayValue": "9 commits",
+          "summary": "9 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 16,
@@ -3122,7 +3122,7 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3341,
+      "stars": 3344,
       "forks": 2339,
       "openIssues": 4,
       "openPullRequests": 3,
@@ -3141,7 +3141,7 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-25T15:24:59+00:00",
+      "updatedAt": "2026-12-26T06:05:38+00:00",
       "size": 209936,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
@@ -3452,7 +3452,7 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3341,
+      "stars": 3344,
       "lastUpdate": "2026-12-25T03:05:25+00:00",
       "isStub": false,
       "stubReason": null
