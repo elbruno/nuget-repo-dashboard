@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:08:57.7347935+00:00",
+  "generatedAt": "2026-12-28T20:01:15.2255743+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -2833,7 +2833,7 @@
       "description": "Provider-independent .NET framework for collaborative Microsoft Agent Framework agents, coordinating through a shared Blackboard with event-driven execution.",
       "language": "HTML",
       "license": "MIT",
-      "lastPush": "2026-12-23T22:58:39+00:00",
+      "lastPush": "2026-12-28T19:50:44+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 0,
@@ -2850,7 +2850,7 @@
       ],
       "createdAt": "2026-12-20T01:05:39+00:00",
       "updatedAt": "2026-12-25T03:06:23+00:00",
-      "size": 14375,
+      "size": 15410,
       "defaultBranch": "main",
       "homepage": "https://elbruno.github.io/ElBruno.MAF.Swarm/",
       "hasWiki": false,
@@ -2870,7 +2870,7 @@
       "watchPurpose": null,
       "watchDateAdded": null,
       "maintainability": {
-        "totalScore": 83,
+        "totalScore": 100,
         "availablePoints": 60,
         "status": "good",
         "label": "Good",
@@ -2879,9 +2879,9 @@
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 28,
-          "displayValue": "28 commits",
-          "summary": "28 commits in the last 30 days."
+          "value": 44,
+          "displayValue": "44 commits",
+          "summary": "44 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -2892,12 +2892,12 @@
           "summary": "No recent closed issues with close-time data."
         },
         "releaseFrequency": {
-          "score": 10,
+          "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 2,
-          "displayValue": "2 releases",
-          "summary": "2 package releases in the last 30 days across 2 packages."
+          "value": 4,
+          "displayValue": "4 releases",
+          "summary": "4 package releases in the last 30 days across 2 packages."
         },
         "testCoverage": {
           "score": 0,
@@ -3122,14 +3122,14 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3350,
+      "stars": 3355,
       "forks": 2340,
-      "openIssues": 4,
-      "openPullRequests": 3,
+      "openIssues": 5,
+      "openPullRequests": 4,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
       "language": "C#",
       "license": "MIT",
-      "lastPush": "2026-12-25T03:05:25+00:00",
+      "lastPush": "2026-12-28T03:49:52+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 49,
@@ -3141,8 +3141,8 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-27T09:35:11+00:00",
-      "size": 209936,
+      "updatedAt": "2026-12-28T18:58:37+00:00",
+      "size": 209946,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
@@ -3214,11 +3214,34 @@
       "closedIssuesCount": 3,
       "recentPullRequests": [
         {
+          "number": 588,
+          "title": "Bump the nuget group with 48 updates",
+          "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/588",
+          "createdAt": "2026-12-28T03:49:53+00:00",
+          "updatedAt": "2026-12-28T03:49:54+00:00",
+          "mergedAt": null,
+          "closedAt": null,
+          "userLogin": "dependabot[bot]",
+          "labels": [
+            "dependencies",
+            ".NET"
+          ],
+          "isDraft": false,
+          "state": "open",
+          "additions": 0,
+          "deletions": 0,
+          "changedFiles": 0,
+          "reviewDecision": null,
+          "headBranch": "dependabot/nuget/samples/CoreSamples/07-foundrylocal-agent-tools/main/nuget-111d8a932b",
+          "baseBranch": "main",
+          "commentsCount": 0
+        },
+        {
           "number": 586,
           "title": "Bump Aspire.Dashboard.Sdk.linux-x64 and 39 others",
           "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/586",
           "createdAt": "2026-12-21T04:00:32+00:00",
-          "updatedAt": "2026-12-21T04:00:34+00:00",
+          "updatedAt": "2026-12-28T04:15:16+00:00",
           "mergedAt": null,
           "closedAt": null,
           "userLogin": "dependabot[bot]",
@@ -3241,7 +3264,7 @@
           "title": "Bump the nuget group with 51 updates",
           "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/pull/585",
           "createdAt": "2026-12-21T03:46:10+00:00",
-          "updatedAt": "2026-12-21T03:46:11+00:00",
+          "updatedAt": "2026-12-28T04:15:14+00:00",
           "mergedAt": null,
           "closedAt": null,
           "userLogin": "dependabot[bot]",
@@ -3452,8 +3475,8 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3350,
-      "lastUpdate": "2026-12-25T03:05:25+00:00",
+      "stars": 3355,
+      "lastUpdate": "2026-12-28T03:49:52+00:00",
       "isStub": false,
       "stubReason": null
     }
