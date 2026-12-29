@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:01:19.5153102+00:00",
+  "generatedAt": "2026-12-29T17:15:37.8346835+00:00",
   "totalRepos": 30,
   "profiles": [
     {
@@ -117,15 +117,15 @@
       "icon": "\uD83D\uDD37"
     },
     {
-      "repo": "ElBruno/ElBruno.BM25",
-      "configFile": "ElBruno-ElBruno.BM25.json",
-      "accentColor": "#556C55",
-      "icon": "\uD83D\uDD37"
-    },
-    {
       "repo": "elbruno/elbruno.OllamaSharp.Extensions",
       "configFile": "elbruno-elbruno.OllamaSharp.Extensions.json",
       "accentColor": "#ADA976",
+      "icon": "\uD83D\uDD37"
+    },
+    {
+      "repo": "ElBruno/ElBruno.BM25",
+      "configFile": "ElBruno-ElBruno.BM25.json",
+      "accentColor": "#556C55",
       "icon": "\uD83D\uDD37"
     },
     {
