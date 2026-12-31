@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:59:52.358776+00:00",
+  "generatedAt": "2026-12-31T17:10:39.8568439+00:00",
   "repositories": [
     {
       "owner": "elbruno",
@@ -205,7 +205,7 @@
       "owner": "elbruno",
       "name": "elbruno.localembeddings",
       "fullName": "elbruno/elbruno.localembeddings",
-      "stars": 47,
+      "stars": 48,
       "forks": 2,
       "openIssues": 0,
       "openPullRequests": 0,
@@ -236,7 +236,7 @@
         "vector-embeddings"
       ],
       "createdAt": "2026-02-12T20:46:25+00:00",
-      "updatedAt": "2026-11-21T10:25:17+00:00",
+      "updatedAt": "2026-12-31T04:46:04+00:00",
       "size": 62520,
       "defaultBranch": "main",
       "homepage": null,
@@ -2833,7 +2833,7 @@
       "description": "Provider-independent .NET framework for collaborative Microsoft Agent Framework agents, coordinating through a shared Blackboard with event-driven execution.",
       "language": "HTML",
       "license": "MIT",
-      "lastPush": "2026-12-29T20:53:23+00:00",
+      "lastPush": "2026-12-31T15:49:25+00:00",
       "archived": false,
       "retired": false,
       "watchersCount": 0,
@@ -2849,8 +2849,8 @@
         "multi-agent-systems"
       ],
       "createdAt": "2026-12-20T01:05:39+00:00",
-      "updatedAt": "2026-12-25T03:06:23+00:00",
-      "size": 15537,
+      "updatedAt": "2026-12-30T21:45:59+00:00",
+      "size": 15229,
       "defaultBranch": "main",
       "homepage": "https://elbruno.github.io/ElBruno.MAF.Swarm/",
       "hasWiki": false,
@@ -2879,9 +2879,9 @@
           "score": 20,
           "maxScore": 20,
           "available": true,
-          "value": 48,
-          "displayValue": "48 commits",
-          "summary": "48 commits in the last 30 days."
+          "value": 65,
+          "displayValue": "65 commits",
+          "summary": "65 commits in the last 30 days."
         },
         "issueResolution": {
           "score": 0,
@@ -3122,8 +3122,8 @@
       "owner": "microsoft",
       "name": "Generative-AI-for-beginners-dotnet",
       "fullName": "microsoft/Generative-AI-for-beginners-dotnet",
-      "stars": 3364,
-      "forks": 2342,
+      "stars": 3366,
+      "forks": 2344,
       "openIssues": 5,
       "openPullRequests": 4,
       "description": "Five lessons, learn how to really apply AI to your .NET Applications",
@@ -3141,13 +3141,13 @@
         "semantic-kernel"
       ],
       "createdAt": "2025-01-10T19:32:34+00:00",
-      "updatedAt": "2026-12-30T14:00:01+00:00",
+      "updatedAt": "2026-12-31T08:42:46+00:00",
       "size": 209946,
       "defaultBranch": "main",
       "homepage": "https://aka.ms/genainet",
       "hasWiki": true,
       "hasPages": false,
-      "networkCount": 2342,
+      "networkCount": 2344,
       "visibility": "public",
       "htmlUrl": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet",
       "recentIssues": [
@@ -3475,7 +3475,7 @@
       "description": "Hands-on course for building practical generative AI applications with .NET",
       "purpose": "Track practical .NET generative AI patterns, samples, and recommended Microsoft tooling.",
       "dateAdded": "2026-08-19",
-      "stars": 3364,
+      "stars": 3366,
       "lastUpdate": "2026-12-28T03:49:52+00:00",
       "isStub": false,
       "stubReason": null
